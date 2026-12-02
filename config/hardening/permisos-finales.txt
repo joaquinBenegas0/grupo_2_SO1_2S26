@@ -1,0 +1,5 @@
+-rw------- 1 root     root      581 Nov 29 21:19 /boot/grub/grub.cfg
+drwxr-xr-x 2 root     root     4096 Nov 29 21:18 /etc/ssh/sshd_config.d/
+drwxr-s--- 2 alumno01 docentes 4096 Nov 29 21:22 /srv/entregas/alumno01/subidas
+drwxr-s--- 2 alumno02 docentes 4096 Nov 28 17:24 /srv/entregas/alumno02/subidas
+drwxr-s--- 2 alumno03 docentes 4096 Nov 28 17:24 /srv/entregas/alumno03/subidas

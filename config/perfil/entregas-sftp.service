@@ -1,0 +1,17 @@
+[Unit]
+Description=EntregaLFS - servicio de entregas por SFTP (puerto 2222)
+Documentation=man:sshd(8) man:sshd_config(5)
+After=network.target sshd.service
+
+[Service]
+Type=simple
+ExecStartPre=/usr/sbin/sshd -t -f /etc/ssh/sshd_entregas_config
+ExecStart=/usr/sbin/sshd -D -e -f /etc/ssh/sshd_entregas_config
+ExecReload=/usr/sbin/sshd -t -f /etc/ssh/sshd_entregas_config
+ExecReload=/bin/kill -HUP $MAINPID
+KillMode=process
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

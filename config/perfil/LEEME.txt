@@ -1,0 +1,16 @@
+EntregaLFS - servicio principal del perfil (grupo 2, SO1 2026)
+
+Archivos:
+  sshd_entregas_config   -> /etc/ssh/sshd_entregas_config (600 root)
+  entregas-sftp.service  -> /etc/systemd/system/entregas-sftp.service
+  instalar-servicio.sh   crea grupos, cuentas, /srv/entregas e instala la unidad
+
+Estructura:
+  /srv/entregas                 root:root 755   (chroot del docente)
+  /srv/entregas/<alumno>        root:root 755   (chroot del alumno: sshd exige root y sin escritura)
+  /srv/entregas/<alumno>/subidas <alumno>:docentes 2750 (el alumno escribe; docentes leen; otros nada)
+
+Administracion:
+  systemctl start|stop|restart|status entregas-sftp
+  systemctl enable|disable entregas-sftp
+  journalctl -u entregas-sftp

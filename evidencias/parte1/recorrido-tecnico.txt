@@ -1,0 +1,526 @@
+EntregaLFS - recorrido tecnico   2026-11-29 21:46:01 -0300   grupo2-lfs
+
+
+########## 1. ARRANQUE: GRUB, kernel y systemd como PID 1 ##########
+
+$ sed -E 's/(password_pbkdf2 [^ ]+ ).*/\1<hash oculto>/' /boot/grub/grub.cfg
+set default=0
+set timeout=5
+set superusers="admin"
+password_pbkdf2 admin <hash oculto>
+insmod part_msdos
+insmod ext2
+search --set=root --fs-uuid 5c48e8b5-537e-47ff-9c07-d841ac5d57a3
+menuentry "LFS 13.1-systemd grupo 2" --unrestricted {
+  linux /boot/vmlinuz-7.1.8-lfs-13.1-systemd root=PARTUUID=6d92c1ac-01 ro
+}
+
+$ cat /proc/cmdline
+BOOT_IMAGE=/boot/vmlinuz-7.1.8-lfs-13.1-systemd root=PARTUUID=6d92c1ac-01 ro
+
+$ dmesg | head -5
+[    0.000000] Linux version 7.1.8 (root@grupo-2-lfs-host) (gcc (GCC) 16.2.0, GNU ld (GNU Binutils) 2.47.20260726) #2 SMP PREEMPT_DYNAMIC Fri Nov 20 12:09:41 -03 2026
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-7.1.8-lfs-13.1-systemd root=PARTUUID=6d92c1ac-01 ro
+[    0.000000] [Firmware Bug]: TSC doesn't count with P0 frequency!
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff]  System RAM
+
+$ dmesg | grep -iE 'Kernel command line|EXT4-fs.*mounted|Run /sbin/init|systemd\[1\]: systemd' | head -8
+[    0.749244] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-7.1.8-lfs-13.1-systemd root=PARTUUID=6d92c1ac-01 ro
+[    3.493664] EXT4-fs (sda1): mounted filesystem 5c48e8b5-537e-47ff-9c07-d841ac5d57a3 ro with ordered data mode. Quota mode: none.
+[    3.543106] Run /sbin/init as init process
+[    4.359340] systemd[1]: systemd 261.2 running in system mode (-PAM -AUDIT -SELINUX -APPARMOR +IMA +IPE +SMACK -SECCOMP -GCRYPT -GNUTLS +OPENSSL +ACL +BLKID -CURL -ELFUTILS -FIDO2 -IDN2 +KMOD -LIBCRYPTSETUP -LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE -TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP -LIBARCHIVE)
+[    4.972803] systemd[1]: systemd-journald.service: unit configures an IP firewall, but the local system does not support BPF/cgroup firewalling.
+[    4.972989] systemd[1]: systemd-journald.service: (This warning is only shown for the first unit using IP firewalling.)
+[    4.986200] systemd[1]: Starting Generate Network Units from Kernel Command Line...
+[    5.339243] EXT4-fs (sda1): re-mounted 5c48e8b5-537e-47ff-9c07-d841ac5d57a3 r/w.
+
+$ systemd-analyze
+Startup finished in 3.300s (kernel) + 2.832s (userspace) = 6.132s 
+graphical.target reached after 2.829s in userspace.
+
+$ systemd-analyze critical-chain --no-pager | head -15
+The time when unit became active or started is printed after the "@" character.
+The time the unit took to start is printed after the "+" character.
+
+graphical.target @2.829s
+└─multi-user.target @2.826s
+  └─systemd-logind.service @2.682s +138ms
+    └─basic.target @2.661s
+      └─sockets.target @2.660s
+        └─systemd-machined.socket @2.660s +46us
+          └─sysinit.target @2.646s
+            └─systemd-resolved.service @1.486s +1.156s
+              └─systemd-sysctl.service @1.391s +64ms
+                └─systemd-journald.socket @1.258s +74us
+                  └─-.mount @1.137s
+                    └─-.slice @1.137s
+
+$ ps -p 1 -o pid,ppid,user,comm,args
+    PID    PPID USER     COMMAND         COMMAND
+      1       0 root     systemd         /sbin/init
+
+$ pstree -p | head -40
+systemd(1)-+-agetty(224)
+           |-dbus-daemon(221)
+           |-sshd(228)---sshd-session(286)---sshd-session(289)---bash(290)---bash(291)---bash(294)-+-head(310)
+           |                                                                                       `-pstree(309)
+           |-sshd(249)
+           |-systemd-journal(126)
+           |-systemd-logind(234)
+           |-systemd-network(203)
+           |-systemd-nsresou(154)-+-systemd-nsresou(185)
+           |                      |-systemd-nsresou(186)
+           |                      |-systemd-nsresou(187)
+           |                      |-systemd-nsresou(188)
+           |                      |-systemd-nsresou(189)
+           |                      |-systemd-nsresou(194)
+           |                      `-systemd-nsresou(195)
+           |-systemd-oomd(129)
+           |-systemd-resolve(149)
+           |-systemd-timesyn(168)---{systemd-timesyn}(205)
+           |-systemd-udevd(169)
+           `-systemd-userdbd(150)-+-systemd-userwor(181)
+                                  |-systemd-userwor(182)
+                                  |-systemd-userwor(183)
+                                  |-systemd-userwor(191)
+                                  |-systemd-userwor(192)
+                                  `-systemd-userwor(193)
+
+$ readlink /sbin/init
+../lib/systemd/systemd
+
+
+########## 2. ARCHIVOS Y MONTAJES ##########
+
+$ cat /etc/fstab
+UUID=5c48e8b5-537e-47ff-9c07-d841ac5d57a3 / ext4 defaults 1 1
+
+$ findmnt --real
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/sda1 ext4   rw,relatime
+
+$ findmnt -t proc,sysfs,devtmpfs,tmpfs,devpts,cgroup2
+TARGET                                      SOURCE   FSTYPE   OPTIONS
+/dev                                        devtmpfs devtmpfs rw,relatime,size=6124216k,nr_inodes=1531054,mode=755
+|-/dev/shm                                  tmpfs    tmpfs    rw,nosuid,nodev
+`-/dev/pts                                  devpts   devpts   rw,nosuid,noexec,relatime,gid=5,mode=600,ptmxmode=000
+/proc                                       proc     proc     rw,nosuid,nodev,noexec,relatime
+/sys                                        sysfs    sysfs    rw,nosuid,nodev,noexec,relatime
+`-/sys/fs/cgroup                            cgroup2  cgroup2  rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+/run                                        tmpfs    tmpfs    rw,nosuid,nodev,size=2450976k,nr_inodes=819200,mode=755
+|-/run/credentials/systemd-journald.service none     tmpfs    ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,noswap
+|-/run/credentials/systemd-resolved.service none     tmpfs    ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,noswap
+|-/run/credentials/systemd-networkd.service none     tmpfs    ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,noswap
+`-/run/credentials/getty@tty1.service       none     tmpfs    ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,noswap
+/tmp                                        tmpfs    tmpfs    rw,nosuid,nodev,nr_inodes=1048576
+
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        40G  7.1G   31G  19% /
+devtmpfs        5.9G     0  5.9G   0% /dev
+tmpfs           5.9G     0  5.9G   0% /dev/shm
+tmpfs           2.4G  508K  2.4G   1% /run
+tmpfs           5.9G     0  5.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+
+$ ls -ld / /etc /usr /var /home /tmp /boot /srv
+dr-xr-xr-x 20 root root 4096 Nov  8 05:46 /
+drwxr-xr-x  3 root root 4096 Nov 20 12:10 /boot
+drwxr-xr-x 28 root root 4096 Nov 29 21:18 /etc
+drwxr-xr-x  3 root root 4096 Nov 20 10:18 /home
+drwxr-xr-x  3 root root 4096 Nov 28 17:24 /srv
+drwxrwxrwt  7 root root  140 Nov 29 21:44 /tmp
+drwxr-xr-x 10 root root 4096 Nov 19 01:44 /usr
+drwxr-xr-x 11 root root 4096 Nov 29 21:18 /var
+
+$ ls /
+bin
+boot
+dev
+etc
+home
+lib
+lib64
+lost+found
+media
+mnt
+opt
+proc
+root
+run
+sbin
+sources
+srv
+sys
+tmp
+usr
+var
+
+
+########## 3. PROCESOS, USUARIOS Y PERMISOS ##########
+
+$ id
+uid=0(root) gid=0(root) groups=0(root)
+
+$ id joaquin
+uid=1000(joaquin) gid=1000(joaquin) groups=1000(joaquin),1003(admins)
+
+$ id alumno01
+uid=1001(alumno01) gid=1001(estudiantes) groups=1001(estudiantes)
+
+$ getent group admins estudiantes docentes
+admins:x:1003:joaquin
+estudiantes:x:1001:
+docentes:x:1002:
+
+$ ls -l /etc/passwd /etc/shadow /usr/bin/su /usr/bin/passwd
+-rw-r--r-- 1 root root   1229 Nov 28 17:24 /etc/passwd
+-r-------- 1 root root    950 Nov 28 17:27 /etc/shadow
+-rwsr-xr-x 1 root root 501512 Nov 18 04:05 /usr/bin/passwd
+-rwsr-xr-x 1 root root 311144 Nov 18 04:05 /usr/bin/su
+
+$ ls -ld /srv/entregas /srv/entregas/alumno01 /srv/entregas/alumno01/subidas
+drwxr-xr-x 5 root     root     4096 Nov 28 17:24 /srv/entregas
+drwxr-xr-x 3 root     root     4096 Nov 28 17:24 /srv/entregas/alumno01
+drwxr-s--- 2 alumno01 docentes 4096 Nov 29 21:22 /srv/entregas/alumno01/subidas
+
+$ ps aux --sort=-rss | head -15
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  3.5  0.1  25916 14904 ?        Ss   21:44   0:02 /sbin/init
+root         126  0.2  0.1  34232 12976 ?        Ss   21:44   0:00 /usr/lib/systemd/systemd-journald
+systemd+     149  0.1  0.1  17832 12912 ?        Ss   21:44   0:00 /usr/lib/systemd/systemd-resolved
+root         169  0.3  0.0  35440 11468 ?        Ss   21:44   0:00 /usr/lib/systemd/systemd-udevd
+root         286  0.5  0.0  13892 10080 ?        Ss   21:45   0:00 sshd-session: joaquin [postauth]
+systemd+     203  0.2  0.0  14384  9644 ?        Ss   21:44   0:00 /usr/lib/systemd/systemd-networkd
+systemd+     168  0.1  0.0  86588  8620 ?        Ssl  21:44   0:00 /usr/lib/systemd/systemd-timesyncd
+root         228  0.0  0.0  10516  7932 ?        Ss   21:44   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         249  0.0  0.0  10500  7852 ?        Ss   21:44   0:00 sshd: /usr/sbin/sshd -D -e -f /etc/ssh/sshd_entregas_config [listener] 0 of 10-100 startups
+joaquin      289  1.6  0.0  13892  7584 ?        S    21:45   0:00 sshd-session: joaquin@pts/0
+message+     221  0.0  0.0  10496  6660 ?        Ss   21:44   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         234  0.0  0.0   8856  6372 ?        Ss   21:44   0:00 /usr/lib/systemd/systemd-logind
+root         183  0.0  0.0  10944  6144 ?        S    21:44   0:00 systemd-userwork: waiting...
+systemd+     129  0.0  0.0   8704  5900 ?        Ss   21:44   0:00 /usr/lib/systemd/systemd-oomd
+
+$ ps -eo pid,user,unit,comm | grep -E 'sshd|systemd-journald|networkd|resolved' | head
+    126 root     systemd-journald.service        systemd-journal
+    149 systemd+ systemd-resolved.service        systemd-resolve
+    203 systemd+ systemd-networkd.service        systemd-network
+    228 root     sshd.service                    sshd
+    249 root     entregas-sftp.service           sshd
+    286 root     sshd.service                    sshd-session
+    289 joaquin  sshd.service                    sshd-session
+    290 joaquin  sshd.service                    bash
+    291 root     sshd.service                    bash
+    294 root     sshd.service                    bash
+
+
+########## 4. DISPOSITIVOS E INTERFACES: /dev, /proc, /sys ##########
+
+$ ls /dev | head -40
+autofs
+block
+bsg
+bus
+cdrom
+char
+console
+core
+cpu
+cpu_dma_latency
+disk
+dri
+fd
+full
+hpet
+hugepages
+hwrng
+input
+kmsg
+log
+loop-control
+loop0
+loop1
+loop2
+loop3
+loop4
+loop5
+loop6
+loop7
+mapper
+mem
+mqueue
+null
+nvram
+port
+ptmx
+pts
+random
+rfkill
+rtc
+
+$ ls -l /dev/sda* /dev/sdb* /dev/null /dev/tty1 2>/dev/null
+crw-rw-rw- 1 root root 1,  3 Nov 29 21:44 /dev/null
+brw-rw---- 1 root disk 8,  0 Nov 29 21:44 /dev/sda
+brw-rw---- 1 root disk 8,  1 Nov 29 21:44 /dev/sda1
+brw-rw---- 1 root disk 8, 16 Nov 29 21:44 /dev/sdb
+brw-rw---- 1 root disk 8, 17 Nov 29 21:44 /dev/sdb1
+brw-rw---- 1 root disk 8, 18 Nov 29 21:44 /dev/sdb2
+brw-rw---- 1 root disk 8, 19 Nov 29 21:44 /dev/sdb3
+crw------- 1 root tty  4,  1 Nov 29 21:44 /dev/tty1
+
+$ grep -m1 'model name' /proc/cpuinfo; grep -c ^processor /proc/cpuinfo
+model name	: AMD Ryzen 7 260 w/ Radeon 780M Graphics
+6
+
+$ head -3 /proc/meminfo
+MemTotal:       12254864 kB
+MemFree:        11976736 kB
+MemAvailable:   12008816 kB
+
+$ cat /proc/version
+Linux version 7.1.8 (root@grupo-2-lfs-host) (gcc (GCC) 16.2.0, GNU ld (GNU Binutils) 2.47.20260726) #2 SMP PREEMPT_DYNAMIC Fri Nov 20 12:09:41 -03 2026
+
+$ ls /sys/class/net /sys/block
+/sys/block:
+loop0
+loop1
+loop2
+loop3
+loop4
+loop5
+loop6
+loop7
+sda
+sdb
+sr0
+
+/sys/class/net:
+enp0s3
+enp0s8
+lo
+
+$ cat /sys/class/net/enp0s8/address
+08:00:27:bd:16:27
+
+$ ip addr
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 08:00:27:2f:3f:06 brd ff:ff:ff:ff:ff:ff
+    altname enx0800272f3f06
+    inet 10.0.2.15/24 metric 1024 brd 10.0.2.255 scope global dynamic enp0s3
+       valid_lft 86326sec preferred_lft 86326sec
+    inet6 fd17:625c:f037:2:a00:27ff:fe2f:3f06/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 86329sec preferred_lft 14329sec
+    inet6 fe80::a00:27ff:fe2f:3f06/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+3: enp0s8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 08:00:27:bd:16:27 brd ff:ff:ff:ff:ff:ff
+    altname enx080027bd1627
+    inet 192.168.56.102/24 metric 1024 brd 192.168.56.255 scope global dynamic enp0s8
+       valid_lft 525sec preferred_lft 525sec
+    inet6 fe80::a00:27ff:febd:1627/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+
+$ ip route
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 1024 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 1024 
+10.0.2.2 dev enp0s3 proto dhcp scope link src 10.0.2.15 metric 1024 
+192.168.56.0/24 dev enp0s8 proto kernel scope link src 192.168.56.102 metric 1024 
+192.168.100.1 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 1024 
+
+$ cat /etc/systemd/network/10-eth-dhcp.network
+[Match]
+Name=en*
+
+[Network]
+DHCP=ipv4
+
+[DHCPv4]
+UseDomains=true
+
+$ networkctl --no-pager
+IDX LINK   TYPE     OPERATIONAL SETUP
+  1 lo     loopback carrier     unmanaged
+  2 enp0s3 ether    routable    configured
+  3 enp0s8 ether    routable    configured
+
+3 links listed.
+
+
+########## 5. SERVICIOS, PUERTOS Y REGISTROS ##########
+
+$ systemctl list-units --type=service --state=running --no-pager
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION
+  dbus.service                loaded active running D-Bus System Message Bus
+  entregas-sftp.service       loaded active running EntregaLFS - servicio de entregas por SFTP (puerto 2222)
+  getty@tty1.service          loaded active running Getty on tty1
+  sshd.service                loaded active running OpenSSH Daemon
+  systemd-journald.service    loaded active running Journal Service
+  systemd-logind.service      loaded active running User Login Management
+  systemd-networkd.service    loaded active running Network Management
+  systemd-nsresourced.service loaded active running Namespace Resource Manager
+  systemd-oomd.service        loaded active running Userspace Out-Of-Memory (OOM) Killer
+  systemd-resolved.service    loaded active running Network Name Resolution
+  systemd-timesyncd.service   loaded active running Network Time Synchronization
+  systemd-udevd.service       loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service     loaded active running User Database Manager
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+13 loaded units listed.
+
+$ ss -tlnp
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=149,fd=25))
+LISTEN 0      0         127.0.0.53:53        0.0.0.0:*    users:(("systemd-resolve",pid=149,fd=23))
+LISTEN 0      0            0.0.0.0:2222      0.0.0.0:*    users:(("sshd",pid=249,fd=6))
+LISTEN 0      0            0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=228,fd=6))
+LISTEN 0      0            0.0.0.0:5355      0.0.0.0:*    users:(("systemd-resolve",pid=149,fd=14))
+LISTEN 0      0                  *:2222            *:*    users:(("sshd",pid=249,fd=7))
+LISTEN 0      0                  *:22              *:*    users:(("sshd",pid=228,fd=7))
+LISTEN 0      0                  *:5355            *:*    users:(("systemd-resolve",pid=149,fd=16))
+
+--- puerto -> proceso -> unidad ---
+puerto 22    proceso sshd             pid 228    unidad sshd.service
+puerto 53    proceso systemd-resolve  pid 149    unidad systemd-resolved.service
+puerto 2222  proceso sshd             pid 249    unidad entregas-sftp.service
+puerto 5355  proceso systemd-resolve  pid 149    unidad systemd-resolved.service
+
+$ systemctl status sshd --no-pager | head -12
+● sshd.service - OpenSSH Daemon
+     Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-11-29 21:44:57 -03; 1min 5s ago
+ Invocation: 1dccdfe3183e436dbfdd93d804ed8fdc
+   Main PID: 228 (sshd)
+      Tasks: 8 (limit: 14354)
+     Memory: 32M (peak: 33M)
+        CPU: 1.306s
+     CGroup: /system.slice/sshd.service
+             ├─228 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+             ├─286 "sshd-session: joaquin [postauth]"
+             ├─289 "sshd-session: joaquin@pts/0"
+
+$ systemctl status entregas-sftp --no-pager | head -12
+● entregas-sftp.service - EntregaLFS - servicio de entregas por SFTP (puerto 2222)
+     Loaded: loaded (/etc/systemd/system/entregas-sftp.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-11-29 21:44:58 -03; 1min 5s ago
+ Invocation: dbe391435c2146f695c8889d87aea130
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+    Process: 240 ExecStartPre=/usr/sbin/sshd -t -f /etc/ssh/sshd_entregas_config (code=exited, status=0/SUCCESS)
+   Main PID: 249 (sshd)
+      Tasks: 1 (limit: 14354)
+     Memory: 1.1M (peak: 2M)
+        CPU: 51ms
+     CGroup: /system.slice/entregas-sftp.service
+
+$ systemctl cat entregas-sftp
+# /etc/systemd/system/entregas-sftp.service
+[Unit]
+Description=EntregaLFS - servicio de entregas por SFTP (puerto 2222)
+Documentation=man:sshd(8) man:sshd_config(5)
+After=network.target sshd.service
+
+[Service]
+Type=simple
+ExecStartPre=/usr/sbin/sshd -t -f /etc/ssh/sshd_entregas_config
+ExecStart=/usr/sbin/sshd -D -e -f /etc/ssh/sshd_entregas_config
+ExecReload=/usr/sbin/sshd -t -f /etc/ssh/sshd_entregas_config
+ExecReload=/bin/kill -HUP $MAINPID
+KillMode=process
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target
+
+$ systemctl show entregas-sftp -p Requires,Wants,After,WantedBy,Restart,MainPID,ActiveState,UnitFileState
+Requires=system.slice sysinit.target
+Wants=
+WantedBy=multi-user.target
+After=sshd.service systemd-journald.socket network.target sysinit.target basic.target system.slice
+ActiveState=active
+UnitFileState=enabled
+Restart=on-failure
+MainPID=249
+
+$ systemctl list-dependencies multi-user.target --no-pager | head -25
+multi-user.target
+● ├─dbus.service
+● ├─entregas-sftp.service
+● ├─sshd.service
+● ├─systemd-ask-password-wall.path
+● ├─systemd-logind.service
+● ├─systemd-networkd.service
+● ├─systemd-oomd.service
+● ├─basic.target
+● │ ├─-.mount
+● │ ├─tmp.mount
+● │ ├─paths.target
+● │ ├─slices.target
+● │ │ ├─-.slice
+● │ │ └─system.slice
+● │ ├─sockets.target
+● │ │ ├─dbus.socket
+● │ │ ├─sshd-unix-local.socket
+● │ │ ├─systemd-ask-password.socket
+● │ │ ├─systemd-coredump.socket
+● │ │ ├─systemd-creds.socket
+● │ │ ├─systemd-factory-reset.socket
+● │ │ ├─systemd-hostnamed.socket
+● │ │ ├─systemd-journalctl.socket
+○ │ │ ├─systemd-journald-audit.socket
+
+$ journalctl -b -u entregas-sftp --no-pager | tail -10
+Nov 29 21:44:57 grupo2-lfs systemd[1]: Starting EntregaLFS - servicio de entregas por SFTP (puerto 2222)...
+Nov 29 21:44:58 grupo2-lfs systemd[1]: Started EntregaLFS - servicio de entregas por SFTP (puerto 2222).
+Nov 29 21:44:58 grupo2-lfs sshd[249]: Server listening on 0.0.0.0 port 2222.
+Nov 29 21:44:58 grupo2-lfs sshd[249]: Server listening on :: port 2222.
+
+$ journalctl -b -p warning --no-pager | tail -10
+Nov 29 21:44:56 grupo2-lfs kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Nov 29 21:44:56 grupo2-lfs kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Nov 29 21:44:56 grupo2-lfs kernel: amd_pstate: The CPPC feature is supported but currently disabled by the BIOS.
+                                   Please enable it if your BIOS has the CPPC option.
+Nov 29 21:44:56 grupo2-lfs kernel: amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+Nov 29 21:44:56 grupo2-lfs kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+Nov 29 21:44:56 grupo2-lfs systemd[1]: systemd-journald.service: unit configures an IP firewall, but the local system does not support BPF/cgroup firewalling.
+Nov 29 21:44:56 grupo2-lfs systemd[1]: systemd-journald.service: (This warning is only shown for the first unit using IP firewalling.)
+Nov 29 21:44:57 grupo2-lfs systemd-oomd[129]: No swap; memory pressure usage will be degraded
+Nov 29 21:44:58 grupo2-lfs dbus-daemon[221]: Failed to drop supplementary groups: Operation not permitted
+
+$ journalctl --list-boots --no-pager | tail -4
+ -3 5767dc9922bd4d7dbf55e0f1460487a5 Fri 2026-11-20 17:12:03 -03 Fri 2026-11-20 17:12:05 -03
+ -2 a6fbe854e3d844b59083fcbe7167decb Sat 2026-11-28 17:19:11 -03 Sat 2026-11-28 17:52:47 -03
+ -1 48ac7e5d81094199a4a4168a90644a48 Sun 2026-11-29 21:13:34 -03 Sun 2026-11-29 21:28:03 -03
+  0 c8c562d4eb3445699562224744ff1493 Sun 2026-11-29 21:44:56 -03 Sun 2026-11-29 21:45:55 -03
+
+
+########## 6. SESION GRAFICA (componentes instalados) ##########
+
+$ Xorg -version 2>&1 | head -3
+
+X.Org X Server 1.21.1.24
+X Protocol Version 11, Revision 0
+
+$ fluxbox -version 2>&1 | head -1
+Fluxbox 1.3.7 : (c) 2001-2015 Fluxbox Team 
+
+$ xterm -version 2>&1 | head -1
+XTerm(411)
+
+$ ls -l /usr/bin/Xorg /usr/bin/startx /home/joaquin/.xinitrc
+-rw-r--r-- 1 joaquin joaquin       13 Nov 20 12:01 /home/joaquin/.xinitrc
+-rwsr-xr-x 1 root    root    14766728 Nov 20 11:59 /usr/bin/Xorg
+-rwxr-xr-x 1 root    root        9870 Nov 20 11:59 /usr/bin/startx

@@ -1,0 +1,7 @@
+# EntregaLFS - binarios SUID/SGID autorizados: ruta  modo  justificacion
+/usr/bin/su 4755 escalada del administrador (grupo admins)
+/usr/bin/passwd 4755 cada usuario cambia su propia contrasena
+/usr/bin/mount 4755 montajes de util-linux (montajes de usuario en fstab)
+/usr/bin/umount 4755 complemento de mount
+/usr/bin/Xorg 4755 sesion grafica obligatoria (sec. 9): sin PAM, logind no cede el video a un usuario comun
+/usr/libexec/dbus-daemon-launch-helper 4110 activacion de servicios de D-Bus (solo grupo messagebus)
