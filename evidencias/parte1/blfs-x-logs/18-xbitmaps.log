@@ -1,0 +1,33 @@
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating xbitmaps.pc
+config.status: creating config.h
+configure: WARNING: unrecognized options: --disable-static
+make[1]: Entering directory '/sources/blfs/x/xbitmaps-1.1.4'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/include/X11/bitmaps'
+ /usr/bin/mkdir -p '/usr/share/pkgconfig'
+ /usr/bin/install -c -m 644 xbitmaps.pc '/usr/share/pkgconfig'
+ /usr/bin/install -c -m 644 1x1 2x2 black black6 boxes box6 calculator cntr_ptr cntr_ptrmsk cross_weave dimple1 dimple3 dot dropbar7 dropbar8 escherknot flagdown flagup flipped_gray gray gray1 gray3 grid16 grid2 grid4 grid8 hlines2 hlines3 icon keyboard16 left_ptr left_ptrmsk letters light_gray mailempty mailemptymsk mailfull mailfullmsk mensetmanus menu10 '/usr/include/X11/bitmaps'
+ /usr/bin/install -c -m 644 menu12 menu16 menu6 menu8 noletters opendot opendotMask plaid right_ptr right_ptrmsk root_weave scales sipb star starMask stipple target terminal tie_fighter vlines2 vlines3 weird_size wide_weave wingdogs woman xfd_icon xlogo11 xlogo16 xlogo32 xlogo64 xsnow '/usr/include/X11/bitmaps'
+make[1]: Leaving directory '/sources/blfs/x/xbitmaps-1.1.4'

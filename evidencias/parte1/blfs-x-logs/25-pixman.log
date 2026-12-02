@@ -1,0 +1,231 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/pixman-0.46.4
+Build dir: /sources/blfs/x/pixman-0.46.4/build
+Build type: native build
+Project name: pixman
+Project version: 0.46.4
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -ftrapping-math: YES 
+Compiler for C supports arguments -Wunused-local-typedefs: YES 
+Checking if "SSSE3 Intrinsic Support" compiles: YES 
+Checking if "test for ASM .func directive" compiles: YES 
+Checking if "test for ASM .syntax unified directive" compiles: NO 
+Checking if "test for ASM leading underscore" links: NO 
+Checking if "GNU Inline ASM support." compiles: YES 
+Run-time dependency OpenMP found: YES 5.2
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency gtk+-3.0 found: NO  (tried pkg-config and cmake)
+Run-time dependency glib-2.0 found: NO  (tried pkg-config and cmake)
+Run-time dependency libpng found: YES 1.6.58
+Library m found: YES
+Run-time dependency threads found: YES
+Has header "pthread.h" : YES 
+Checking for function "sigaction" : YES 
+Checking for function "alarm" : YES 
+Checking for function "mprotect" : YES 
+Checking for function "getpagesize" : YES 
+Checking for function "mmap" : YES 
+Checking for function "getisax" : NO 
+Checking for function "gettimeofday" : YES 
+Checking for function "posix_memalign" : YES 
+Checking for function "feenableexcept" with dependency -lm: YES 
+Header "fenv.h" has symbol "FE_DIVBYZERO" : YES 
+Check usable header "sys/mman.h" : YES 
+Check usable header "fenv.h" : YES 
+Check usable header "unistd.h" : YES 
+Checking if "TLS via __thread" compiles: YES 
+Checking if "__attribute__((constructor))" links: YES 
+Checking if "__attribute__((destructor))" links: YES 
+Checking if "Has float128 support" links: YES 
+Checking for function "clz" : YES 
+Checking if "Support for GCC vector extensions" links: YES 
+Checking for size of "long" : 8 
+Configuring pixman-config.h using configuration
+Configuring pixman-version.h using configuration
+Compiler for C supports function attribute dllexport: NO 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Build targets in project: 45
+
+pixman 0.46.4
+
+  User defined options
+    buildtype: release
+    prefix   : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/123] Compiling C object pixman/libpixman-ssse3.a.p/pixman-ssse3.c.o
+[2/123] Linking static target pixman/libpixman-ssse3.a
+[3/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman.c.o
+[4/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-arm.c.o
+[5/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-bits-image.c.o
+[6/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-edge.c.o
+[7/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-edge-accessors.c.o
+[8/123] Compiling C object pixman/libpixman-mmx.a.p/pixman-mmx.c.o
+[9/123] Linking static target pixman/libpixman-mmx.a
+[10/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-access-accessors.c.o
+[11/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-filter.c.o
+[12/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-glyph.c.o
+[13/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-general.c.o
+[14/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-gradient-walker.c.o
+[15/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-image.c.o
+[16/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-implementation.c.o
+[17/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-linear-gradient.c.o
+[18/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-mips.c.o
+[19/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-noop.c.o
+[20/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-ppc.c.o
+[21/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-radial-gradient.c.o
+[22/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-matrix.c.o
+[23/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-combine32.c.o
+[24/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-region16.c.o
+[25/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-riscv.c.o
+[26/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-solid-fill.c.o
+[27/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-timer.c.o
+[28/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-trap.c.o
+[29/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-utils.c.o
+[30/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-x86.c.o
+[31/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-region32.c.o
+[32/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-access.c.o
+[33/123] Compiling C object test/utils/libtestutils.a.p/utils-prng.c.o
+[34/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-combine-float.c.o
+[35/123] Compiling C object test/infinite-loop.p/infinite-loop.c.o
+[36/123] Compiling C object test/trap-crasher.p/trap-crasher.c.o
+[37/123] Compiling C object test/oob-test.p/oob-test.c.o
+[38/123] Compiling C object test/fence-image-self-test.p/fence-image-self-test.c.o
+[39/123] Compiling C object test/region-translate-test.p/region-translate-test.c.o
+[40/123] Compiling C object test/utils/libtestutils.a.p/utils.c.o
+[41/123] Compiling C object test/a1-trap-test.p/a1-trap-test.c.o
+[42/123] Linking static target test/utils/libtestutils.a
+[43/123] Compiling C object test/fetch-test.p/fetch-test.c.o
+[44/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-region64f.c.o
+[45/123] Compiling C object test/radial-invalid.p/radial-invalid.c.o
+[46/123] Compiling C object test/pdf-op-test.p/pdf-op-test.c.o
+[47/123] Compiling C object test/region-fractional-test.p/region-fractional-test.c.o
+[48/123] Compiling C object test/region-test.p/region-test.c.o
+[49/123] Compiling C object test/combiner-test.p/combiner-test.c.o
+[50/123] Compiling C object test/prng-test.p/prng-test.c.o
+[51/123] Compiling C object test/rotate-test.p/rotate-test.c.o
+[52/123] Compiling C object test/alpha-loop.p/alpha-loop.c.o
+[53/123] Compiling C object test/scaling-crash-test.p/scaling-crash-test.c.o
+[54/123] Compiling C object test/scaling-helpers-test.p/scaling-helpers-test.c.o
+[55/123] Compiling C object test/gradient-crash-test.p/gradient-crash-test.c.o
+[56/123] Compiling C object test/pixel-test.p/pixel-test.c.o
+../test/pixel-test.c: In function 'verify':
+../test/pixel-test.c:2977:27: warning: 'mask' may be used uninitialized [-Wmaybe-uninitialized]
+ 2977 |     if (have_mask && mask != NULL)
+      |                           ^
+../test/pixel-test.c:2861:27: note: 'mask' was declared here
+ 2861 |     pixman_image_t *src, *mask, *dest;
+      |                           ^~~~
+[57/123] Compiling C object test/alphamap.p/alphamap.c.o
+[58/123] Compiling C object test/matrix-test.p/matrix-test.c.o
+[59/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-conical-gradient.c.o
+[60/123] Compiling C object test/filter-reduction-test.p/filter-reduction-test.c.o
+[61/123] Compiling C object test/composite-traps-test.p/composite-traps-test.c.o
+[62/123] Compiling C object test/region-contains-test.p/region-contains-test.c.o
+[63/123] Compiling C object test/glyph-test.p/glyph-test.c.o
+[64/123] Compiling C object pixman/libpixman-sse2.a.p/pixman-sse2.c.o
+[65/123] Compiling C object test/cover-test.p/cover-test.c.o
+[66/123] Compiling C object test/solid-test.p/solid-test.c.o
+[67/123] Linking static target pixman/libpixman-sse2.a
+[68/123] Compiling C object test/blitters-test.p/blitters-test.c.o
+[69/123] Compiling C object test/scaling-test.p/scaling-test.c.o
+[70/123] Compiling C object test/affine-test.p/affine-test.c.o
+[71/123] Compiling C object test/neg-stride-test.p/neg-stride-test.c.o
+[72/123] Compiling C object test/thread-test.p/thread-test.c.o
+[73/123] Compiling C object test/radial-perf-test.p/radial-perf-test.c.o
+[74/123] Compiling C object test/check-formats.p/check-formats.c.o
+[75/123] Compiling C object test/scaling-bench.p/scaling-bench.c.o
+[76/123] Compiling C object test/composite.p/composite.c.o
+[77/123] Compiling C object test/stress-test.p/stress-test.c.o
+[78/123] Compiling C object test/affine-bench.p/affine-bench.c.o
+[79/123] Compiling C object test/tolerance-test.p/tolerance-test.c.o
+../test/tolerance-test.c: In function 'verify':
+../test/tolerance-test.c:225:18: warning: 'dest_pixel' may be used uninitialized [-Wmaybe-uninitialized]
+  225 |             if (!pixel_checker_check (&dest_checker, dest_pixel, &result))
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../test/tolerance-test.c:205:22: note: 'dest_pixel' was declared here
+  205 |             uint32_t dest_pixel, orig_dest_pixel, src_pixel, mask_pixel;
+      |                      ^~~~~~~~~~
+../test/tolerance-test.c:270:17: warning: 'orig_dest_pixel' may be used uninitialized [-Wmaybe-uninitialized]
+  270 |                 printf ("      PIXMAN_%s,\t0x%x\n", format_name (dest->bits.format), orig_dest_pixel);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../test/tolerance-test.c:205:34: note: 'orig_dest_pixel' was declared here
+  205 |             uint32_t dest_pixel, orig_dest_pixel, src_pixel, mask_pixel;
+      |                                  ^~~~~~~~~~~~~~~
+../test/tolerance-test.c:268:17: warning: 'src_pixel' may be used uninitialized [-Wmaybe-uninitialized]
+  268 |                 printf ("      PIXMAN_%s,\t0x%x,\n", format_name (source->bits.format), src_pixel);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../test/tolerance-test.c:205:51: note: 'src_pixel' was declared here
+  205 |             uint32_t dest_pixel, orig_dest_pixel, src_pixel, mask_pixel;
+      |                                                   ^~~~~~~~~
+../test/tolerance-test.c:269:17: warning: 'mask_pixel' may be used uninitialized [-Wmaybe-uninitialized]
+  269 |                 printf ("      PIXMAN_%s,\t0x%x,\n", format_name (mask->bits.format), mask_pixel);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../test/tolerance-test.c:205:62: note: 'mask_pixel' was declared here
+  205 |             uint32_t dest_pixel, orig_dest_pixel, src_pixel, mask_pixel;
+      |                                                              ^~~~~~~~~~
+[80/123] Compiling C object test/lowlevel-blt-bench.p/lowlevel-blt-bench.c.o
+../test/lowlevel-blt-bench.c: In function 'bench_L':
+../test/lowlevel-blt-bench.c:182:18: warning: variable 'q' set but not used [-Wunused-but-set-variable=]
+  182 |     int          q = 0;
+      |                  ^
+[81/123] Compiling C object pixman/libpixman-1.so.0.46.4.p/pixman-fast-path.c.o
+[82/123] Linking target pixman/libpixman-1.so.0.46.4
+[83/123] Generating symbol file pixman/libpixman-1.so.0.46.4.p/libpixman-1.so.0.46.4.symbols
+[84/123] Linking target test/region-translate-test
+[85/123] Linking target test/trap-crasher
+[86/123] Linking target test/fence-image-self-test
+[87/123] Linking target test/oob-test
+[88/123] Linking target test/infinite-loop
+[89/123] Linking target test/fetch-test
+[90/123] Linking target test/prng-test
+[91/123] Linking target test/a1-trap-test
+[92/123] Linking target test/region-fractional-test
+[93/123] Linking target test/scaling-crash-test
+[94/123] Linking target test/alpha-loop
+[95/123] Linking target test/radial-invalid
+[96/123] Linking target test/pdf-op-test
+[97/123] Linking target test/region-test
+[98/123] Linking target test/combiner-test
+[99/123] Linking target test/scaling-helpers-test
+[100/123] Linking target test/rotate-test
+[101/123] Linking target test/gradient-crash-test
+[102/123] Linking target test/pixel-test
+[103/123] Linking target test/composite-traps-test
+[104/123] Linking target test/alphamap
+[105/123] Linking target test/glyph-test
+[106/123] Linking target test/solid-test
+[107/123] Linking target test/region-contains-test
+[108/123] Linking target test/filter-reduction-test
+[109/123] Linking target test/stress-test
+[110/123] Linking target test/matrix-test
+[111/123] Linking target test/cover-test
+[112/123] Linking target test/blitters-test
+[113/123] Linking target test/composite
+[114/123] Linking target test/affine-test
+[115/123] Linking target test/thread-test
+[116/123] Linking target test/lowlevel-blt-bench
+[117/123] Linking target test/tolerance-test
+[118/123] Linking target test/scaling-test
+[119/123] Linking target test/neg-stride-test
+[120/123] Linking target test/radial-perf-test
+[121/123] Linking target test/scaling-bench
+[122/123] Linking target test/check-formats
+[123/123] Linking target test/affine-bench
+[0/1] Installing files
+Installing pixman/libpixman-1.so.0.46.4 to /usr/lib
+Installing /sources/blfs/x/pixman-0.46.4/pixman/pixman.h to /usr/include/pixman-1
+Installing /sources/blfs/x/pixman-0.46.4/build/pixman/pixman-version.h to /usr/include/pixman-1
+Installing /sources/blfs/x/pixman-0.46.4/build/meson-private/pixman-1.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libpixman-1.so.0.46.4 to /usr/lib/libpixman-1.so.0
+Installing symlink pointing to libpixman-1.so.0 to /usr/lib/libpixman-1.so

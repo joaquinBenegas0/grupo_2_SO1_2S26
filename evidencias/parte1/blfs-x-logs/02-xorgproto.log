@@ -1,0 +1,228 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/xorgproto-2025.1
+Build dir: /sources/blfs/x/xorgproto-2025.1/build
+Build type: native build
+Project name: xorgproto
+Project version: 2025.1
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Configuring applewmproto.pc using configuration
+Configuring bigreqsproto.pc using configuration
+Configuring compositeproto.pc using configuration
+Configuring damageproto.pc using configuration
+Configuring dmxproto.pc using configuration
+Configuring dpmsproto.pc using configuration
+Configuring dri2proto.pc using configuration
+Configuring dri3proto.pc using configuration
+Configuring fixesproto.pc using configuration
+Configuring fontsproto.pc using configuration
+Configuring glproto.pc using configuration
+Configuring inputproto.pc using configuration
+Configuring kbproto.pc using configuration
+Configuring presentproto.pc using configuration
+Configuring randrproto.pc using configuration
+Configuring recordproto.pc using configuration
+Configuring renderproto.pc using configuration
+Configuring resourceproto.pc using configuration
+Configuring scrnsaverproto.pc using configuration
+Configuring videoproto.pc using configuration
+Configuring xcmiscproto.pc using configuration
+Configuring xextproto.pc using configuration
+Configuring xf86bigfontproto.pc using configuration
+Configuring xf86dgaproto.pc using configuration
+Configuring xf86driproto.pc using configuration
+Configuring xf86vidmodeproto.pc using configuration
+Configuring xineramaproto.pc using configuration
+Configuring xproto.pc using configuration
+Configuring xwaylandproto.pc using configuration
+Has header "sys/param.h" : YES 
+Has header "sys/types.h" : YES 
+Has header "sys/time.h" : YES 
+Has header "sys/select.h" : YES 
+Checking whether type "fd_set" has member "fds_bits" : NO 
+Checking whether type "fd_set" has member "__fds_bits" : YES 
+Configuring Xpoll.h using configuration
+Program scripts/keysym-generator.py found: YES (/sources/blfs/x/xorgproto-2025.1/scripts/keysym-generator.py)
+Build targets in project: 0
+
+xorgproto 2025.1
+
+  User defined options
+    prefix: /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: no work to do.
+[0/1] Installing files
+Installing /sources/blfs/x/xorgproto-2025.1/include/GL/glxint.h to /usr/include/GL
+Installing /sources/blfs/x/xorgproto-2025.1/include/GL/glxmd.h to /usr/include/GL
+Installing /sources/blfs/x/xorgproto-2025.1/include/GL/glxproto.h to /usr/include/GL
+Installing /sources/blfs/x/xorgproto-2025.1/include/GL/glxtokens.h to /usr/include/GL
+Installing /sources/blfs/x/xorgproto-2025.1/include/GL/internal/glcore.h to /usr/include/GL/internal
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/ap_keysym.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/DECkeysym.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/HPkeysym.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/keysymdef.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/keysym.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Sunkeysym.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xalloca.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xarch.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xatom.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xdefs.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/XF86keysym.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xfuncs.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xfuncproto.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/X.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xmd.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xosdefs.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xos.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xos_r.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xproto.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xprotostr.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xthreads.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xw32defs.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/XWDFile.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xwindows.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/Xwinsock.h to /usr/include/X11
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/dri/xf86dri.h to /usr/include/X11/dri
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/dri/xf86driproto.h to /usr/include/X11/dri
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/dri/xf86dristr.h to /usr/include/X11/dri
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/ag.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/agproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/applewmconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/applewmproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/bigreqsproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/bigreqstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/composite.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/compositeproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/cup.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/cupproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/damageproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/damagewire.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dbe.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dbeproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dmx.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dmxproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dpmsconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dpmsproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dri2proto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dri2tokens.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/dri3proto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/EVI.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/EVIproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/ge.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/geproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/lbx.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/lbxproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/mitmiscconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/mitmiscproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/multibufconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/multibufproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/panoramiXproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/presentproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/presenttokens.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/randr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/randrproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/recordconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/recordproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/recordstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/render.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/renderproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/saver.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/saverproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/secur.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/securproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/shapeconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/shapeproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/shapestr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/shm.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/shmproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/shmstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/syncconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/syncproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/syncstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xcmiscproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xcmiscstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86bigfont.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86bigfproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86bigfstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dga1const.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dga1proto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dga1str.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dgaconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dga.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dgaproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86dgastr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86vm.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86vmproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xf86vmstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xfixesproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xfixeswire.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XI2.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XI2proto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XI.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XIproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XKB.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XKBproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XKBsrv.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XKBstr.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XResproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xtestconst.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xtestext1const.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xtestext1proto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xtestproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/Xv.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XvMC.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/XvMCproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/Xvproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/extensions/xwaylandproto.h to /usr/include/X11/extensions
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/fonts/font.h to /usr/include/X11/fonts
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/fonts/fontproto.h to /usr/include/X11/fonts
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/fonts/fontstruct.h to /usr/include/X11/fonts
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/fonts/FS.h to /usr/include/X11/fonts
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/fonts/fsmasks.h to /usr/include/X11/fonts
+Installing /sources/blfs/x/xorgproto-2025.1/include/X11/fonts/FSproto.h to /usr/include/X11/fonts
+Installing /sources/blfs/x/xorgproto-2025.1/build/applewmproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/bigreqsproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/compositeproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/damageproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/dmxproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/dpmsproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/dri2proto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/dri3proto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/fixesproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/fontsproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/glproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/inputproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/kbproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/presentproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/randrproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/recordproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/renderproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/resourceproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/scrnsaverproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/videoproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xcmiscproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xextproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xf86bigfontproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xf86dgaproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xf86driproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xf86vidmodeproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xineramaproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/build/xwaylandproto.pc to /usr/share/pkgconfig
+Installing /sources/blfs/x/xorgproto-2025.1/compositeproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/damageproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/dri2proto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/dri3proto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/fixesproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/presentproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/randrproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/renderproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/resproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/xv-protocol-v2.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/xwaylandproto.txt to /usr/share/doc/xorgproto
+Installing /sources/blfs/x/xorgproto-2025.1/build/include/X11/Xpoll.h to /usr/include/X11
+renamed '/usr/share/doc/xorgproto' -> '/usr/share/doc/xorgproto-2025.1'

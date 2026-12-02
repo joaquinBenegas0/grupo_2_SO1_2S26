@@ -1,0 +1,374 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/libinput-1.31.3
+Build dir: /sources/blfs/x/libinput-1.31.3/build
+Build type: native build
+Project name: libinput
+Project version: 1.31.3
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wno-error=deprecated-declarations: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES (cached)
+Compiler for C supports arguments -Wimplicit-fallthrough: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wincompatible-pointer-types: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Fetching value of define "static_assert" : _Static_assert 
+Header "dirent.h" has symbol "versionsort" : YES 
+Fetching value of define "SYS_pidfd_open" : 434 
+Checking for function "sigabbrev_np" : YES 
+Header "errno.h" has symbol "program_invocation_short_name" : YES 
+Has header "xlocale.h" : NO 
+Checking if "has C23 auto keyword" compiles: NO 
+Checking if "locale.h" links: YES 
+Header "sys/ptrace.h" has symbol "PTRACE_ATTACH" : YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Run-time dependency libudev found: YES 261
+Run-time dependency libevdev found: YES 1.13.6
+Library m found: YES
+Library rt found: YES
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency lua-5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua found: NO  (tried pkg-config and cmake)
+Run-time dependency mtdev found: YES 1.1.7
+Configuring 80-libinput-device-groups.rules using configuration
+Configuring 90-libinput-fuzz-override.rules using configuration
+Configuring 80-libinput-device-groups-litest.rules using configuration
+Configuring 90-libinput-fuzz-override-litest.rules using configuration
+Header "sys/epoll.h" has symbol "epoll_create1" : YES 
+Configuring test-util-includes-util-backtrace.h.c using configuration
+Configuring test-util-includes-util-bits.h.c using configuration
+Configuring test-util-includes-util-input-event.h.c using configuration
+Configuring test-util-includes-util-list.h.c using configuration
+Configuring test-util-includes-util-files.h.c using configuration
+Configuring test-util-includes-util-macros.h.c using configuration
+Configuring test-util-includes-util-matrix.h.c using configuration
+Configuring test-util-includes-util-prop-parsers.h.c using configuration
+Configuring test-util-includes-util-ratelimit.h.c using configuration
+Configuring test-util-includes-util-stringbuf.h.c using configuration
+Configuring test-util-includes-util-strings.h.c using configuration
+Configuring test-util-includes-util-time.h.c using configuration
+Configuring libinput-version.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Program test/test_quirks_files.py found: YES (/sources/blfs/x/libinput-1.31.3/test/test_quirks_files.py)
+Program test/helper-copy-and-exec-from-tmp.sh found: YES (/sources/blfs/x/libinput-1.31.3/test/helper-copy-and-exec-from-tmp.sh)
+Program test/symbols-leak-test found: YES (/sources/blfs/x/libinput-1.31.3/test/symbols-leak-test)
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Configuring libinput.1 using configuration
+Configuring libinput-analyze.1 using configuration
+Configuring libinput-analyze-buttons.1 using configuration
+Configuring libinput-analyze-per-slot-delta.1 using configuration
+Configuring libinput-analyze-recording.1 using configuration
+Configuring libinput-analyze-touch-down-state.1 using configuration
+Configuring libinput-debug-events.1 using configuration
+Configuring libinput-debug-tablet.1 using configuration
+Configuring libinput-debug-tablet-pad.1 using configuration
+Configuring libinput-list-devices.1 using configuration
+Configuring libinput-list-kernel-devices.1 using configuration
+Configuring libinput-measure.1 using configuration
+Configuring libinput-measure-fuzz.1 using configuration
+Configuring libinput-measure-touchpad-size.1 using configuration
+Configuring libinput-measure-touchpad-tap.1 using configuration
+Configuring libinput-measure-touchpad-pressure.1 using configuration
+Configuring libinput-measure-touch-size.1 using configuration
+Configuring libinput-quirks.1 using configuration
+Configuring libinput-record.1 using configuration
+Configuring libinput-replay.1 using configuration
+Configuring libinput-test.1 using configuration
+Configuring libinput-quirks-list.1 using configuration
+Configuring libinput-quirks-validate.1 using configuration
+Configuring config.h using configuration
+Build targets in project: 48
+
+libinput 1.31.3
+
+  Plugins
+    Plugins enabled   : NO
+    Autoload plugins  : NO
+    Lua Plugin support: NO
+
+  Tests
+    Tests enabled     : NO
+    Install tests     : NO
+
+  User defined options
+    buildtype         : release
+    debug-gui         : false
+    libwacom          : false
+    prefix            : /usr
+    tests             : false
+    udev-dir          : /usr/lib/udev
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/141] Compiling C object liblibinput-util.a.p/src_util-ratelimit.c.o
+[2/141] Compiling C object liblibinput-util.a.p/src_util-list.c.o
+[3/141] Compiling C object libinput.so.10.13.0.p/src_filter-flat.c.o
+[4/141] Compiling C object libinput.so.10.13.0.p/src_filter.c.o
+[5/141] Compiling C object liblibinput-util.a.p/src_util-prop-parsers.c.o
+[6/141] Compiling C object liblibinput-util.a.p/src_util-strings.c.o
+[7/141] Compiling C object liblibinput-util.a.p/src_util-files.c.o
+[8/141] Linking static target liblibinput-util.a
+[9/141] Compiling C object libinput.so.10.13.0.p/src_filter-custom.c.o
+[10/141] Compiling C object libinput.so.10.13.0.p/src_filter-touchpad-flat.c.o
+[11/141] Compiling C object libinput.so.10.13.0.p/src_filter-low-dpi.c.o
+[12/141] Compiling C object libinput.so.10.13.0.p/src_filter-mouse.c.o
+[13/141] Compiling C object libinput.so.10.13.0.p/src_filter-touchpad.c.o
+[14/141] Compiling C object libinput.so.10.13.0.p/src_filter-touchpad-x230.c.o
+[15/141] Compiling C object libinput.so.10.13.0.p/src_filter-tablet.c.o
+[16/141] Compiling C object libinput.so.10.13.0.p/src_filter-trackpoint-flat.c.o
+[17/141] Compiling C object libinput.so.10.13.0.p/src_filter-trackpoint.c.o
+[18/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-mouse-wheel-lowres.c.o
+[19/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-mouse-wheel.c.o
+[20/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-tablet-double-tool.c.o
+[21/141] Compiling C object libquirks.a.p/src_quirks.c.o
+[22/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-tablet-forced-tool.c.o
+[23/141] Linking static target libquirks.a
+[24/141] Compiling C object libinput.so.10.13.0.p/src_libinput-private-config.c.o
+[25/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-tablet-eraser-button.c.o
+[26/141] Compiling C object libinput.so.10.13.0.p/src_evdev-plugin.c.o
+[27/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-tablet-proximity-timer.c.o
+[28/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin.c.o
+[29/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-button-debounce.c.o
+[30/141] Compiling C object libinput.so.10.13.0.p/src_evdev-totem.c.o
+[31/141] Compiling C object libinput.so.10.13.0.p/src_evdev-middle-button.c.o
+[32/141] Compiling C object libinput.so.10.13.0.p/src_evdev-fallback.c.o
+[33/141] Compiling C object libinput.so.10.13.0.p/src_evdev.c.o
+[34/141] Compiling C object libinput.so.10.13.0.p/src_evdev-mt-touchpad-thumb.c.o
+[35/141] Compiling C object libinput.so.10.13.0.p/src_libinput.c.o
+[36/141] Compiling C object libinput.so.10.13.0.p/src_evdev-tablet-pad-leds.c.o
+[37/141] Compiling C object libinput.so.10.13.0.p/src_evdev-mt-touchpad-buttons.c.o
+[38/141] Compiling C object libinput.so.10.13.0.p/src_evdev-tablet-pad.c.o
+[39/141] Compiling C object libinput.so.10.13.0.p/src_evdev-mt-touchpad-tap.c.o
+[40/141] Compiling C object libinput.so.10.13.0.p/src_udev-seat.c.o
+[41/141] Compiling C object libinput.so.10.13.0.p/src_libinput-plugin-mtdev.c.o
+[42/141] Compiling C object libinput.so.10.13.0.p/src_evdev-mt-touchpad-edge-scroll.c.o
+[43/141] Compiling C object libinput.so.10.13.0.p/src_timer.c.o
+[44/141] Compiling C object libinput.so.10.13.0.p/src_evdev-mt-touchpad-gestures.c.o
+[45/141] Compiling C object libinput.so.10.13.0.p/src_path-seat.c.o
+[46/141] Compiling C object libinput.so.10.13.0.p/src_util-libinput.c.o
+[47/141] Compiling C object libfilter.a.p/src_filter-flat.c.o
+[48/141] Compiling C object libfilter.a.p/src_filter-low-dpi.c.o
+[49/141] Compiling C object libinput.so.10.13.0.p/src_evdev-tablet.c.o
+../src/evdev-tablet.c: In function 'tablet_init':
+../src/evdev-tablet.c:2935:26: warning: unused variable 'li' [-Wunused-variable]
+ 2935 |         struct libinput *li = evdev_libinput_context(device);
+      |                          ^~
+[50/141] Compiling C object libfilter.a.p/src_filter.c.o
+[51/141] Compiling C object libfilter.a.p/src_filter-mouse.c.o
+[52/141] Compiling C object libfilter.a.p/src_filter-custom.c.o
+[53/141] Compiling C object libfilter.a.p/src_filter-touchpad-x230.c.o
+[54/141] Compiling C object libfilter.a.p/src_filter-trackpoint-flat.c.o
+[55/141] Compiling C object libfilter.a.p/src_filter-tablet.c.o
+[56/141] Compiling C object libfilter.a.p/src_filter-trackpoint.c.o
+[57/141] Compiling C object libfilter.a.p/src_filter-touchpad.c.o
+[58/141] Compiling C object libfilter.a.p/src_filter-touchpad-flat.c.o
+[59/141] Compiling C object libinput.so.10.13.0.p/src_evdev-mt-touchpad.c.o
+[60/141] Generating libinput-git-version.h with a custom command
+[61/141] Compiling C object libinput-fuzz-extract.p/udev_libinput-fuzz-extract.c.o
+[62/141] Compiling C object libinput-fuzz-extract.p/src_util-prop-parsers.c.o
+[63/141] Compiling C object liblibinput-util-libinput.a.p/src_util-libinput.c.o
+[64/141] Compiling C object libinput-fuzz-extract.p/src_util-strings.c.o
+[65/141] Compiling C object test-build-util-list.h.p/meson-generated_.._test-util-includes-util-list.h.c.o
+[66/141] Compiling C object test-build-util-bits.h.p/meson-generated_.._test-util-includes-util-bits.h.c.o
+[67/141] Compiling C object test-build-util-input-event.h.p/meson-generated_.._test-util-includes-util-input-event.h.c.o
+[68/141] Compiling C object test-build-util-macros.h.p/meson-generated_.._test-util-includes-util-macros.h.c.o
+[69/141] Compiling C object test-build-util-backtrace.h.p/meson-generated_.._test-util-includes-util-backtrace.h.c.o
+[70/141] Compiling C object libinput-fuzz-to-zero.p/udev_libinput-fuzz-to-zero.c.o
+[71/141] Linking target libinput.so.10.13.0
+[72/141] Compiling C object test-build-util-matrix.h.p/meson-generated_.._test-util-includes-util-matrix.h.c.o
+[73/141] Compiling C object test-build-util-files.h.p/meson-generated_.._test-util-includes-util-files.h.c.o
+[74/141] Compiling C object test-build-util-ratelimit.h.p/meson-generated_.._test-util-includes-util-ratelimit.h.c.o
+[75/141] Linking static target libfilter.a
+[76/141] Compiling C object test-build-util-prop-parsers.h.p/meson-generated_.._test-util-includes-util-prop-parsers.h.c.o
+[77/141] Compiling C object test-build-util-stringbuf.h.p/meson-generated_.._test-util-includes-util-stringbuf.h.c.o
+[78/141] Linking static target liblibinput-util-libinput.a
+[79/141] Compiling C object test-build-util-time.h.p/meson-generated_.._test-util-includes-util-time.h.c.o
+[80/141] Compiling C object test-build-util-strings.h.p/meson-generated_.._test-util-includes-util-strings.h.c.o
+[81/141] Compiling C object libinput-device-group.p/udev_libinput-device-group.c.o
+[82/141] Compiling C object libtools_shared.a.p/tools_shared.c.o
+[83/141] Linking static target libtools_shared.a
+[84/141] Compiling C object libinput-quirks.p/tools_libinput-quirks.c.o
+[85/141] Generating symbol file libinput.so.10.13.0.p/libinput.so.10.13.0.symbols
+[86/141] Compiling C object libinput-measure.p/tools_libinput-measure.c.o
+[87/141] Compiling C object libinput-analyze.p/tools_libinput-analyze.c.o
+[88/141] Compiling C object libinput-debug-events.p/tools_libinput-debug-events.c.o
+[89/141] Compiling C object libinput-debug-tablet.p/tools_libinput-debug-tablet.c.o
+[90/141] Compiling C object libinput-debug-tablet-pad.p/tools_libinput-debug-tablet-pad.c.o
+[91/141] Compiling C object test-build-std-gnuc90.p/test_build-pedantic.c.o
+[92/141] Compiling C object test-build-pedantic.p/test_build-pedantic.c.o
+[93/141] Compiling C object libinput-list-devices.p/tools_libinput-list-devices.c.o
+[94/141] Compiling C object libinput.p/tools_libinput-tool.c.o
+[95/141] Compiling C object test-build-linker.p/test_build-pedantic.c.o
+[96/141] Linking target libinput-fuzz-to-zero
+[97/141] Compiling C object test-builddir-lookup.p/test_test-builddir-lookup.c.o
+[98/141] Linking target libinput-device-group
+[99/141] Compiling C++ object test-build-cxx.p/test_build-cxx.cc.o
+[100/141] Linking target test-build-util-input-event.h
+[101/141] Compiling C object libinput-test.p/tools_libinput-test.c.o
+[102/141] Linking target test-build-util-backtrace.h
+[103/141] Linking target test-build-util-bits.h
+[104/141] Linking target libinput-fuzz-extract
+[105/141] Linking target test-build-util-list.h
+[106/141] Linking target test-build-util-matrix.h
+[107/141] Linking target test-build-util-macros.h
+[108/141] Linking target test-build-util-files.h
+[109/141] Compiling C object ptraccel-debug.p/tools_ptraccel-debug.c.o
+[110/141] Linking target test-build-util-stringbuf.h
+[111/141] Linking target test-build-util-prop-parsers.h
+[112/141] Linking target test-build-util-time.h
+[113/141] Linking target test-build-util-ratelimit.h
+[114/141] Linking target test-build-util-strings.h
+[115/141] Copying file plugins/10-example.lua
+[116/141] Copying file plugins/10-pointer-go-slower.lua
+[117/141] Copying file plugins/10-disable-feature.lua
+[118/141] Copying file plugins/10-pointer-go-faster.lua
+[119/141] Copying file plugins/10-dwt.lua
+[120/141] Copying file plugins/10-logitech-mx-master-horiz-scroll.lua
+[121/141] Copying file plugins/10-delay-motion.lua
+[122/141] Copying file plugins/10-wheel-to-button.lua
+[123/141] Copying file plugins/10-copilot-key-override.lua
+[124/141] Copying file plugins/10-tablet-mouse-control.lua
+[125/141] Linking target libinput-debug-tablet
+[126/141] Linking target libinput-debug-tablet-pad
+[127/141] Linking target libinput-list-devices
+[128/141] Linking target libinput-analyze
+[129/141] Linking target libinput-measure
+[130/141] Linking target ptraccel-debug
+[131/141] Linking target libinput-quirks
+[132/141] Linking target libinput-debug-events
+[133/141] Linking target test-builddir-lookup
+[134/141] Linking target libinput
+[135/141] Linking target test-build-pedantic
+[136/141] Linking target test-build-std-gnuc90
+[137/141] Linking target test-build-linker
+[138/141] Linking target test-build-cxx
+[139/141] Linking target libinput-test
+[140/141] Compiling C object libinput-record.p/tools_libinput-record.c.o
+[141/141] Linking target libinput-record
+[1/4] Generating libinput-git-version.h with a custom command
+[1/2] Installing files
+Installing subdir /sources/blfs/x/libinput-1.31.3/quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-glorious.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-acer.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-lenovo.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-cyborg.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-pine64.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-icl.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-gpd.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-positivo.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-trust.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-wareus.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-ite.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-hp.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/10-generic-trackball.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/10-generic-mouse.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-qemu.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-lg.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-apple.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-toshiba.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-kensington.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-contour.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-google.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-hantick.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-wacom.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-nulea.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-pixart.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-dell.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-minisforum.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-sony.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-vmware.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-madcatz.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-elantech.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-alps.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-gigabyte.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-synaptics.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-system76.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-huawei.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-a4tech.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-clevetura.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/10-generic-keyboard.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-goodix.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-starlabs.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-graviton.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-razer.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-framework.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-honor.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-logitech.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-oracle.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-huion.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/50-system-asus.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-microsoft.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-cypress.quirks to /usr/share/libinput
+Installing /sources/blfs/x/libinput-1.31.3/quirks/30-vendor-aiptek.quirks to /usr/share/libinput
+Installing libinput-device-group to /usr/lib/udev
+Installing libinput-fuzz-extract to /usr/lib/udev
+Installing libinput-fuzz-to-zero to /usr/lib/udev
+Installing libinput.so.10.13.0 to /usr/lib
+Installing libinput-debug-events to /usr/libexec/libinput
+Installing libinput-debug-tablet to /usr/libexec/libinput
+Installing libinput-debug-tablet-pad to /usr/libexec/libinput
+Installing libinput-quirks to /usr/libexec/libinput
+Installing libinput-list-devices to /usr/libexec/libinput
+Installing libinput-measure to /usr/libexec/libinput
+Installing libinput-analyze to /usr/libexec/libinput
+Installing libinput-record to /usr/libexec/libinput
+Installing libinput to /usr/bin
+Installing libinput-test to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/src/libinput.h to /usr/include
+Installing new directory /etc/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/80-libinput-device-groups.rules to /usr/lib/udev/rules.d
+Installing /sources/blfs/x/libinput-1.31.3/build/90-libinput-fuzz-override.rules to /usr/lib/udev/rules.d
+Installing /sources/blfs/x/libinput-1.31.3/build/meson-private/libinput.pc to /usr/lib/pkgconfig
+Installing /sources/blfs/x/libinput-1.31.3/completion/zsh/_libinput to /usr/share/zsh/site-functions
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-buttons to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-per-slot-delta to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-recording to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-touch-down-state to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-list-kernel-devices to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-fuzz to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touchpad-size to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touchpad-tap to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touchpad-pressure to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touch-size to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-replay to /usr/libexec/libinput
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-buttons.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-per-slot-delta.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-recording.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-analyze-touch-down-state.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-debug-events.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-debug-tablet.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-debug-tablet-pad.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-list-devices.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-list-kernel-devices.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-fuzz.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touchpad-size.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touchpad-tap.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touchpad-pressure.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-measure-touch-size.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-quirks.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-record.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-replay.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-test.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-quirks-list.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libinput-1.31.3/build/libinput-quirks-validate.1 to /usr/share/man/man1
+Installing symlink pointing to libinput.so.10.13.0 to /usr/lib/libinput.so.10
+Installing symlink pointing to libinput.so.10 to /usr/lib/libinput.so

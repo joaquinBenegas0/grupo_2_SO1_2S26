@@ -1,0 +1,3 @@
+'/usr/share/fluxbox/init' -> '/home/joaquin/.fluxbox/init'
+'/usr/share/fluxbox/keys' -> '/home/joaquin/.fluxbox/keys'
+'/usr/share/fluxbox/menu' -> '/home/joaquin/.fluxbox/menu'

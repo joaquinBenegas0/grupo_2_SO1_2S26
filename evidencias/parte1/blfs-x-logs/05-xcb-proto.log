@@ -1,0 +1,53 @@
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for xmllint... no
+configure: WARNING: xmllint not found; unable to validate against schema.
+checking whether python3 version is >= 2.5... yes
+checking for python3 version... 3.14
+checking for python3 platform... linux
+checking for GNU default python3 prefix... ${prefix}
+checking for GNU default python3 exec_prefix... ${exec_prefix}
+checking for python3 script directory (pythondir)... ${PYTHON_PREFIX}/lib/python3.14/site-packages
+checking for python3 extension module directory (pyexecdir)... ${PYTHON_EXEC_PREFIX}/lib/python3.14/site-packages
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating xcbgen/Makefile
+config.status: creating xcb-proto.pc
+configure: WARNING: unrecognized options: --disable-static
+Making install in src
+make[1]: Entering directory '/sources/blfs/x/xcb-proto-1.17.0/src'
+make[2]: Entering directory '/sources/blfs/x/xcb-proto-1.17.0/src'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/xcb'
+ /usr/bin/install -c -m 644 xcb.xsd xproto.xml bigreq.xml composite.xml damage.xml dbe.xml dpms.xml dri2.xml dri3.xml ge.xml glx.xml present.xml randr.xml record.xml render.xml res.xml screensaver.xml shape.xml shm.xml sync.xml xc_misc.xml xevie.xml xf86dri.xml xf86vidmode.xml xfixes.xml xinerama.xml xinput.xml xkb.xml xprint.xml xselinux.xml xtest.xml xv.xml xvmc.xml '/usr/share/xcb'
+make[2]: Leaving directory '/sources/blfs/x/xcb-proto-1.17.0/src'
+make[1]: Leaving directory '/sources/blfs/x/xcb-proto-1.17.0/src'
+Making install in xcbgen
+make[1]: Entering directory '/sources/blfs/x/xcb-proto-1.17.0/xcbgen'
+make[2]: Entering directory '/sources/blfs/x/xcb-proto-1.17.0/xcbgen'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/lib/python3.14/site-packages/xcbgen'
+ /usr/bin/install -c -m 644 __init__.py error.py expr.py align.py matcher.py state.py xtypes.py '/usr/lib/python3.14/site-packages/xcbgen'
+Byte-compiling python modules...
+__init__.pyerror.pyexpr.pyalign.pymatcher.pystate.pyxtypes.py
+Byte-compiling python modules (optimized versions) ...
+__init__.pyerror.pyexpr.pyalign.pymatcher.pystate.pyxtypes.py
+Byte-compiling python modules (optimized versions) ...
+__init__.pyerror.pyexpr.pyalign.pymatcher.pystate.pyxtypes.py
+make[2]: Leaving directory '/sources/blfs/x/xcb-proto-1.17.0/xcbgen'
+make[1]: Leaving directory '/sources/blfs/x/xcb-proto-1.17.0/xcbgen'
+make[1]: Entering directory '/sources/blfs/x/xcb-proto-1.17.0'
+make[2]: Entering directory '/sources/blfs/x/xcb-proto-1.17.0'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/pkgconfig'
+ /usr/bin/install -c -m 644 xcb-proto.pc '/usr/share/pkgconfig'
+make[2]: Leaving directory '/sources/blfs/x/xcb-proto-1.17.0'
+make[1]: Leaving directory '/sources/blfs/x/xcb-proto-1.17.0'

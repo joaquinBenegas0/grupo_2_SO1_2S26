@@ -1,0 +1,141 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/libepoxy-1.5.10
+Build dir: /sources/blfs/x/libepoxy-1.5.10/build
+Build type: native build
+Project name: libepoxy
+Project version: 1.5.10
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Has header "KHR/khrplatform.h" : YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wbad-function-cast: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Werror=nonnull: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=main: YES 
+Compiler for C supports arguments -Werror=missing-braces: YES 
+Compiler for C supports arguments -Werror=sequence-point: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=trigraphs: YES 
+Compiler for C supports arguments -Werror=array-bounds: YES 
+Compiler for C supports arguments -Werror=write-strings: YES 
+Compiler for C supports arguments -Werror=address: YES 
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES 
+Compiler for C supports arguments -Werror=pointer-to-int-cast: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -Wno-int-conversion: YES 
+Library dl found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Run-time dependency gl found: YES 26.1.7
+Run-time dependency egl found: YES 26.1.7
+Run-time dependency x11 found: YES 1.8.13
+Run-time dependency glesv2 found: YES 26.1.7
+Run-time dependency glesv1_cm found: YES 26.1.7
+Program src/gen_dispatch.py found: YES (/sources/blfs/x/libepoxy-1.5.10/src/gen_dispatch.py)
+Configuring config.h using configuration
+Compiler for C supports link arguments -Wl,-Bsymbolic-functions: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Library dl found: YES
+Checking for function "dlvsym" with dependency -ldl: YES 
+Build targets in project: 26
+
+libepoxy 1.5.10
+
+  User defined options
+    buildtype: release
+    prefix   : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/55] Generating include/epoxy/glx_generated.h with a custom command
+[2/55] Generating src/glx_generated_dispatch.c with a custom command
+[3/55] Generating include/epoxy/egl_generated.h with a custom command
+[4/55] Generating src/egl_generated_dispatch.c with a custom command
+[5/55] Generating include/epoxy/gl_generated.h with a custom command
+[6/55] Generating src/gl_generated_dispatch.c with a custom command
+[7/55] Compiling C object src/libepoxy.so.0.0.0.p/dispatch_glx.c.o
+[8/55] Compiling C object src/libepoxy.so.0.0.0.p/dispatch_egl.c.o
+[9/55] Compiling C object test/libegl_common.a.p/egl_common.c.o
+[10/55] Compiling C object 'test/misc defines.p/miscdefines.c.o'
+[11/55] Compiling C object 'test/header guards.p/headerguards.c.o'
+[12/55] Compiling C object 'test/khronos typedefs.p/khronos_typedefs.c.o'
+[13/55] Compiling C object 'test/khronos typedefs.p/khronos_typedefs_nonepoxy.c.o'
+[14/55] Linking static target test/libegl_common.a
+[15/55] Compiling C object test/egl_has_extension_nocontext.p/egl_has_extension_nocontext.c.o
+../test/egl_has_extension_nocontext.c: In function 'main':
+../test/egl_has_extension_nocontext.c:59:17: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   59 |     first_space = strstr(extensions, " ");
+      |                 ^
+[16/55] Compiling C object test/gl_version.p/gl_version.c.o
+[17/55] Compiling C object test/egl_epoxy_api.p/egl_epoxy_api.c.o
+../test/egl_epoxy_api.c: In function 'main':
+../test/egl_epoxy_api.c:132:17: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  132 |     first_space = strstr(extensions, " ");
+      |                 ^
+[18/55] Compiling C object src/libepoxy.so.0.0.0.p/dispatch_common.c.o
+[19/55] Compiling C object test/egl_gles1_without_glx.p/egl_without_glx.c.o
+[20/55] Compiling C object test/egl_gl.p/egl_gl.c.o
+[21/55] Compiling C object test/egl_gles2_without_glx.p/egl_without_glx.c.o
+[22/55] Compiling C object src/libepoxy.so.0.0.0.p/meson-generated_.._egl_generated_dispatch.c.o
+[23/55] Compiling C object test/glx_beginend.p/glx_beginend.c.o
+[24/55] Compiling C object test/libglx_common.a.p/glx_common.c.o
+[25/55] Compiling C object test/glx_public_api.p/glx_public_api.c.o
+[26/55] Compiling C object test/glx_glxgetprocaddress_nocontext.p/glx_glxgetprocaddress_nocontext.c.o
+[27/55] Compiling C object test/glx_public_api_core.p/glx_public_api_core.c.o
+[28/55] Linking static target test/libglx_common.a
+[29/55] Compiling C object src/libepoxy.so.0.0.0.p/meson-generated_.._glx_generated_dispatch.c.o
+[30/55] Compiling C object test/glx_alias_prefer_same_name.p/dlwrap.c.o
+[31/55] Compiling C object test/glx_shared_znow.p/glx_static.c.o
+[32/55] Compiling C object test/glx_alias_prefer_same_name.p/glx_alias_prefer_same_name.c.o
+[33/55] Compiling C object test/glx_gles2.p/glx_gles2.c.o
+[34/55] Compiling C object test/glx_has_extension_nocontext.p/glx_has_extension_nocontext.c.o
+[35/55] Compiling C object test/glx_gles2.p/dlwrap.c.o
+[36/55] Compiling C object src/libepoxy.so.0.0.0.p/meson-generated_.._gl_generated_dispatch.c.o
+[37/55] Linking target src/libepoxy.so.0.0.0
+[38/55] Generating symbol file src/libepoxy.so.0.0.0.p/libepoxy.so.0.0.0.symbols
+[39/55] Linking target 'test/header guards'
+[40/55] Linking target test/gl_version
+[41/55] Linking target 'test/khronos typedefs'
+[42/55] Linking target test/egl_gles1_without_glx
+[43/55] Linking target 'test/misc defines'
+[44/55] Linking target test/egl_gles2_without_glx
+[45/55] Linking target test/egl_epoxy_api
+[46/55] Linking target test/egl_gl
+[47/55] Linking target test/egl_has_extension_nocontext
+[48/55] Linking target test/glx_glxgetprocaddress_nocontext
+[49/55] Linking target test/glx_has_extension_nocontext
+[50/55] Linking target test/glx_gles2
+[51/55] Linking target test/glx_beginend
+[52/55] Linking target test/glx_public_api_core
+[53/55] Linking target test/glx_shared_znow
+[54/55] Linking target test/glx_public_api
+[55/55] Linking target test/glx_alias_prefer_same_name
+[0/1] Installing files
+Installing include/epoxy/gl_generated.h to /usr/include/epoxy
+Installing include/epoxy/egl_generated.h to /usr/include/epoxy
+Installing include/epoxy/glx_generated.h to /usr/include/epoxy
+Installing src/libepoxy.so.0.0.0 to /usr/lib
+Installing /sources/blfs/x/libepoxy-1.5.10/include/epoxy/common.h to /usr/include/epoxy
+Installing /sources/blfs/x/libepoxy-1.5.10/include/epoxy/gl.h to /usr/include/epoxy
+Installing /sources/blfs/x/libepoxy-1.5.10/include/epoxy/egl.h to /usr/include/epoxy
+Installing /sources/blfs/x/libepoxy-1.5.10/include/epoxy/glx.h to /usr/include/epoxy
+Installing /sources/blfs/x/libepoxy-1.5.10/build/meson-private/epoxy.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libepoxy.so.0.0.0 to /usr/lib/libepoxy.so.0
+Installing symlink pointing to libepoxy.so.0 to /usr/lib/libepoxy.so

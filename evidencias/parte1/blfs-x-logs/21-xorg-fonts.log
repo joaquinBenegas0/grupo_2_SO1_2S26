@@ -1,0 +1,560 @@
+######## font-util-1.4.2
+/sources/blfs/x/font/font-util-1.4.2 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports the include directive... yes (GNU style)
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking dependency style of gcc... gcc3
+checking for gcc options to detect undeclared functions... none needed
+checking for gcc options to ignore future-version functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking for gcc option to support large files... none needed
+checking for reallocarray... yes
+checking for root directory for font files... ${datadir}/fonts/X11
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating man/Makefile
+config.status: creating fontutil.m4
+config.status: creating fontutil.pc
+config.status: creating config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+make  all-recursive
+make[1]: Entering directory '/sources/blfs/x/font/font-util-1.4.2'
+Making all in man
+make[2]: Entering directory '/sources/blfs/x/font/font-util-1.4.2/man'
+  GEN      bdftruncate.1
+  GEN      ucs2any.1
+make[2]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2/man'
+make[2]: Entering directory '/sources/blfs/x/font/font-util-1.4.2'
+  CC       bdftruncate.o
+  CC       ucs2any.o
+  CCLD     bdftruncate
+  CCLD     ucs2any
+make[2]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2'
+make[1]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2'
+Making install in man
+make[1]: Entering directory '/sources/blfs/x/font/font-util-1.4.2/man'
+make[2]: Entering directory '/sources/blfs/x/font/font-util-1.4.2/man'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/man/man1'
+ /usr/bin/install -c -m 644 bdftruncate.1 ucs2any.1 '/usr/share/man/man1'
+make[2]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2/man'
+make[1]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2/man'
+make[1]: Entering directory '/sources/blfs/x/font/font-util-1.4.2'
+make[2]: Entering directory '/sources/blfs/x/font/font-util-1.4.2'
+ /usr/bin/mkdir -p '/usr/share/aclocal'
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/util'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/bin'
+ /usr/bin/install -c -m 644 map-ISO8859-1 map-ISO8859-2 map-ISO8859-3 map-ISO8859-4 map-ISO8859-5 map-ISO8859-6 map-ISO8859-7 map-ISO8859-8 map-ISO8859-9 map-ISO8859-10 map-ISO8859-11 map-ISO8859-13 map-ISO8859-14 map-ISO8859-15 map-ISO8859-16 map-JISX0201.1976-0 map-KOI8-R '/usr/share/fonts/X11/util'
+ /usr/bin/install -c -m 644 fontutil.m4 '/usr/share/aclocal'
+ /usr/bin/install -c -m 644 fontutil.pc '/usr/lib/pkgconfig'
+  /usr/bin/install -c bdftruncate ucs2any '/usr/bin'
+make[2]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2'
+make[1]: Leaving directory '/sources/blfs/x/font/font-util-1.4.2'
+/sources/blfs/x/font
+######## encodings-1.1.0
+/sources/blfs/x/font/encodings-1.1.0 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for mkfontscale... /usr/bin/mkfontscale
+checking if small encodings should be compressed... yes
+checking if large encodings should be compressed... yes
+checking for gzip... /usr/bin/gzip
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for encodings files... ${FONTROOTDIR}/encodings
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating large/Makefile
+configure: WARNING: unrecognized options: --disable-static
+Making all in large
+make[1]: Entering directory '/sources/blfs/x/font/encodings-1.1.0/large'
+  GEN      big5.eten-0.enc.gz
+  GEN      big5hkscs-0.enc.gz
+  GEN      cns11643-1.enc.gz
+  GEN      cns11643-2.enc.gz
+  GEN      cns11643-3.enc.gz
+  GEN      gb18030-0.enc.gz
+  GEN      gb18030.2000-0.enc.gz
+  GEN      gb18030.2000-1.enc.gz
+  GEN      gb2312.1980-0.enc.gz
+  GEN      gbk-0.enc.gz
+  GEN      jisx0201.1976-0.enc.gz
+  GEN      jisx0208.1990-0.enc.gz
+  GEN      jisx0212.1990-0.enc.gz
+  GEN      ksc5601.1992-3.enc.gz
+  GEN      ksc5601.1987-0.enc.gz
+  GEN      sun.unicode.india-0.enc.gz
+  GEN      encodings.dir
+make[1]: Leaving directory '/sources/blfs/x/font/encodings-1.1.0/large'
+make[1]: Entering directory '/sources/blfs/x/font/encodings-1.1.0'
+  GEN      adobe-dingbats.enc.gz
+  GEN      adobe-standard.enc.gz
+  GEN      adobe-symbol.enc.gz
+  GEN      armscii-8.enc.gz
+  GEN      ascii-0.enc.gz
+  GEN      dec-special.enc.gz
+  GEN      ibm-cp437.enc.gz
+  GEN      ibm-cp852.enc.gz
+  GEN      ibm-cp850.enc.gz
+  GEN      iso8859-11.enc.gz
+  GEN      ibm-cp866.enc.gz
+  GEN      iso8859-13.enc.gz
+  GEN      iso8859-14.enc.gz
+  GEN      iso8859-16.enc.gz
+  GEN      iso8859-6.8x.enc.gz
+  GEN      iso8859-6.16.enc.gz
+  GEN      microsoft-cp1250.enc.gz
+  GEN      microsoft-cp1251.enc.gz
+  GEN      microsoft-cp1252.enc.gz
+  GEN      microsoft-cp1254.enc.gz
+  GEN      microsoft-cp1253.enc.gz
+  GEN      microsoft-cp1255.enc.gz
+  GEN      microsoft-cp1256.enc.gz
+  GEN      microsoft-cp1257.enc.gz
+  GEN      microsoft-cp1258.enc.gz
+  GEN      microsoft-win3.1.enc.gz
+  GEN      mulearabic-1.enc.gz
+  GEN      mulearabic-0.enc.gz
+  GEN      mulearabic-2.enc.gz
+  GEN      mulelao-1.enc.gz
+  GEN      suneu-greek.enc.gz
+  GEN      tcvn-0.enc.gz
+  GEN      tis620-2.enc.gz
+  GEN      viscii1.1-1.enc.gz
+  GEN      encodings.dir
+make[1]: Leaving directory '/sources/blfs/x/font/encodings-1.1.0'
+Making install in large
+make[1]: Entering directory '/sources/blfs/x/font/encodings-1.1.0/large'
+make[2]: Entering directory '/sources/blfs/x/font/encodings-1.1.0/large'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/encodings/large'
+ /usr/bin/install -c -m 644 big5.eten-0.enc.gz big5hkscs-0.enc.gz cns11643-1.enc.gz cns11643-2.enc.gz cns11643-3.enc.gz gb18030-0.enc.gz gb18030.2000-0.enc.gz gb18030.2000-1.enc.gz gb2312.1980-0.enc.gz gbk-0.enc.gz jisx0201.1976-0.enc.gz jisx0208.1990-0.enc.gz jisx0212.1990-0.enc.gz ksc5601.1987-0.enc.gz ksc5601.1992-3.enc.gz sun.unicode.india-0.enc.gz encodings.dir '/usr/share/fonts/X11/encodings/large'
+make[2]: Leaving directory '/sources/blfs/x/font/encodings-1.1.0/large'
+make[1]: Leaving directory '/sources/blfs/x/font/encodings-1.1.0/large'
+make[1]: Entering directory '/sources/blfs/x/font/encodings-1.1.0'
+make[2]: Entering directory '/sources/blfs/x/font/encodings-1.1.0'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/encodings'
+ /usr/bin/install -c -m 644 adobe-dingbats.enc.gz adobe-standard.enc.gz adobe-symbol.enc.gz armscii-8.enc.gz ascii-0.enc.gz dec-special.enc.gz ibm-cp437.enc.gz ibm-cp850.enc.gz ibm-cp852.enc.gz ibm-cp866.enc.gz iso8859-11.enc.gz iso8859-13.enc.gz iso8859-14.enc.gz iso8859-16.enc.gz iso8859-6.16.enc.gz iso8859-6.8x.enc.gz microsoft-cp1250.enc.gz microsoft-cp1251.enc.gz microsoft-cp1252.enc.gz microsoft-cp1253.enc.gz microsoft-cp1254.enc.gz microsoft-cp1255.enc.gz microsoft-cp1256.enc.gz microsoft-cp1257.enc.gz microsoft-cp1258.enc.gz microsoft-win3.1.enc.gz mulearabic-0.enc.gz mulearabic-1.enc.gz mulearabic-2.enc.gz mulelao-1.enc.gz suneu-greek.enc.gz tcvn-0.enc.gz tis620-2.enc.gz viscii1.1-1.enc.gz encodings.dir '/usr/share/fonts/X11/encodings'
+make[2]: Leaving directory '/sources/blfs/x/font/encodings-1.1.0'
+make[1]: Leaving directory '/sources/blfs/x/font/encodings-1.1.0'
+/sources/blfs/x/font
+######## font-alias-1.0.6
+/sources/blfs/x/font/font-alias-1.0.6 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for root directory for font files... /usr/share/fonts/X11
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating 100dpi/Makefile
+config.status: creating 75dpi/Makefile
+config.status: creating cyrillic/Makefile
+config.status: creating misc/Makefile
+configure: WARNING: unrecognized options: --disable-static
+Making all in 100dpi
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/100dpi'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/100dpi'
+Making all in 75dpi
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/75dpi'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/75dpi'
+Making all in cyrillic
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/cyrillic'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/cyrillic'
+Making all in misc
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/misc'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/misc'
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6'
+Making install in 100dpi
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/100dpi'
+make[2]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/100dpi'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/100dpi'
+ /usr/bin/install -c -m 644 fonts.alias '/usr/share/fonts/X11/100dpi'
+make[2]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/100dpi'
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/100dpi'
+Making install in 75dpi
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/75dpi'
+make[2]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/75dpi'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/75dpi'
+ /usr/bin/install -c -m 644 fonts.alias '/usr/share/fonts/X11/75dpi'
+make[2]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/75dpi'
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/75dpi'
+Making install in cyrillic
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/cyrillic'
+make[2]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/cyrillic'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/cyrillic'
+ /usr/bin/install -c -m 644 fonts.alias '/usr/share/fonts/X11/cyrillic'
+make[2]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/cyrillic'
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/cyrillic'
+Making install in misc
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/misc'
+make[2]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6/misc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/misc'
+ /usr/bin/install -c -m 644 fonts.alias '/usr/share/fonts/X11/misc'
+make[2]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/misc'
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6/misc'
+make[1]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6'
+make[2]: Entering directory '/sources/blfs/x/font/font-alias-1.0.6'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6'
+make[1]: Leaving directory '/sources/blfs/x/font/font-alias-1.0.6'
+/sources/blfs/x/font
+######## font-adobe-utopia-type1-1.0.5
+/sources/blfs/x/font/font-adobe-utopia-type1-1.0.5 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for Type1 files... ${FONTROOTDIR}/Type1
+checking for fc-cache... /usr/bin/fc-cache
+checking for mkfontdir... /usr/bin/mkfontdir
+checking for mkfontscale... /usr/bin/mkfontscale
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+make: Nothing to be done for 'all'.
+make[1]: Entering directory '/sources/blfs/x/font/font-adobe-utopia-type1-1.0.5'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/Type1'
+ /usr/bin/install -c -m 644 UTB_____.afm UTBI____.afm UTBI____.pfa UTB_____.pfa UTI_____.afm UTI_____.pfa UTRG____.afm UTRG____.pfa '/usr/share/fonts/X11/Type1'
+make  install-data-hook
+make[2]: Entering directory '/sources/blfs/x/font/font-adobe-utopia-type1-1.0.5'
+/usr/bin/mkfontscale /usr/share/fonts/X11/Type1
+/usr/bin/mkfontdir /usr/share/fonts/X11/Type1
+/usr/bin/fc-cache /usr/share/fonts/X11/Type1
+make[2]: Leaving directory '/sources/blfs/x/font/font-adobe-utopia-type1-1.0.5'
+make[1]: Leaving directory '/sources/blfs/x/font/font-adobe-utopia-type1-1.0.5'
+/sources/blfs/x/font
+######## font-bh-ttf-1.0.4
+/sources/blfs/x/font/font-bh-ttf-1.0.4 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for TTF files... ${FONTROOTDIR}/TTF
+checking for fc-cache... /usr/bin/fc-cache
+checking for mkfontdir... /usr/bin/mkfontdir
+checking for mkfontscale... /usr/bin/mkfontscale
+checking for fontconfig's configuration directory... /etc/fonts
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+make: Nothing to be done for 'all'.
+make[1]: Entering directory '/sources/blfs/x/font/font-bh-ttf-1.0.4'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/etc/fonts/conf.avail'
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/TTF'
+ /usr/bin/install -c -m 644 42-luxi-mono.conf '/etc/fonts/conf.avail'
+ /usr/bin/install -c -m 644 luximbi.ttf luximb.ttf luximri.ttf luximr.ttf luxirbi.ttf luxirb.ttf luxirri.ttf luxirr.ttf luxisbi.ttf luxisb.ttf luxisri.ttf luxisr.ttf '/usr/share/fonts/X11/TTF'
+make  install-data-hook
+make[2]: Entering directory '/sources/blfs/x/font/font-bh-ttf-1.0.4'
+/usr/bin/mkfontscale /usr/share/fonts/X11/TTF
+/usr/bin/mkfontdir /usr/share/fonts/X11/TTF
+mkdir -p /etc/fonts/conf.d
+ln -s ../conf.avail/42-luxi-mono.conf /etc/fonts/conf.d
+/usr/bin/fc-cache /usr/share/fonts/X11/TTF
+make[2]: Leaving directory '/sources/blfs/x/font/font-bh-ttf-1.0.4'
+make[1]: Leaving directory '/sources/blfs/x/font/font-bh-ttf-1.0.4'
+/sources/blfs/x/font
+######## font-bh-type1-1.0.4
+/sources/blfs/x/font/font-bh-type1-1.0.4 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for Type1 files... ${FONTROOTDIR}/Type1
+checking for fc-cache... /usr/bin/fc-cache
+checking for mkfontdir... /usr/bin/mkfontdir
+checking for mkfontscale... /usr/bin/mkfontscale
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+make: Nothing to be done for 'all'.
+make[1]: Entering directory '/sources/blfs/x/font/font-bh-type1-1.0.4'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/Type1'
+ /usr/bin/install -c -m 644 l047013t.afm l047013t.pfa l047016t.afm l047016t.pfa l047033t.afm l047033t.pfa l047036t.afm l047036t.pfa l048013t.afm l048013t.pfa l048016t.afm l048016t.pfa l048033t.afm l048033t.pfa l048036t.afm l048036t.pfa l049013t.afm l049013t.pfa l049016t.afm l049016t.pfa l049033t.afm l049033t.pfa l049036t.afm l049036t.pfa '/usr/share/fonts/X11/Type1'
+make  install-data-hook
+make[2]: Entering directory '/sources/blfs/x/font/font-bh-type1-1.0.4'
+/usr/bin/mkfontscale /usr/share/fonts/X11/Type1
+/usr/bin/mkfontdir /usr/share/fonts/X11/Type1
+/usr/bin/fc-cache /usr/share/fonts/X11/Type1
+make[2]: Leaving directory '/sources/blfs/x/font/font-bh-type1-1.0.4'
+make[1]: Leaving directory '/sources/blfs/x/font/font-bh-type1-1.0.4'
+/sources/blfs/x/font
+######## font-ibm-type1-1.0.4
+/sources/blfs/x/font/font-ibm-type1-1.0.4 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for Type1 files... ${FONTROOTDIR}/Type1
+checking for fc-cache... /usr/bin/fc-cache
+checking for mkfontdir... /usr/bin/mkfontdir
+checking for mkfontscale... /usr/bin/mkfontscale
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+make: Nothing to be done for 'all'.
+make[1]: Entering directory '/sources/blfs/x/font/font-ibm-type1-1.0.4'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/Type1'
+ /usr/bin/install -c -m 644 cour.afm courb.afm courbi.afm courbi.pfa courb.pfa couri.afm couri.pfa cour.pfa '/usr/share/fonts/X11/Type1'
+make  install-data-hook
+make[2]: Entering directory '/sources/blfs/x/font/font-ibm-type1-1.0.4'
+/usr/bin/mkfontscale /usr/share/fonts/X11/Type1
+/usr/bin/mkfontdir /usr/share/fonts/X11/Type1
+/usr/bin/fc-cache /usr/share/fonts/X11/Type1
+make[2]: Leaving directory '/sources/blfs/x/font/font-ibm-type1-1.0.4'
+make[1]: Leaving directory '/sources/blfs/x/font/font-ibm-type1-1.0.4'
+/sources/blfs/x/font
+######## font-misc-ethiopic-1.0.5
+/sources/blfs/x/font/font-misc-ethiopic-1.0.5 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for TTF files... ${FONTROOTDIR}/TTF
+checking for directory for OTF files... ${FONTROOTDIR}/OTF
+checking for fc-cache... /usr/bin/fc-cache
+checking for mkfontdir... /usr/bin/mkfontdir
+checking for mkfontscale... /usr/bin/mkfontscale
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+make: Nothing to be done for 'all'.
+make[1]: Entering directory '/sources/blfs/x/font/font-misc-ethiopic-1.0.5'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/OTF'
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/TTF'
+ /usr/bin/install -c -m 644 GohaTibebZemen.otf '/usr/share/fonts/X11/OTF'
+ /usr/bin/install -c -m 644 GohaTibebZemen.ttf '/usr/share/fonts/X11/TTF'
+make  install-data-hook
+make[2]: Entering directory '/sources/blfs/x/font/font-misc-ethiopic-1.0.5'
+/usr/bin/mkfontscale /usr/share/fonts/X11/TTF
+/usr/bin/mkfontdir /usr/share/fonts/X11/TTF
+/usr/bin/mkfontscale /usr/share/fonts/X11/OTF
+/usr/bin/mkfontdir /usr/share/fonts/X11/OTF
+/usr/bin/fc-cache /usr/share/fonts/X11/TTF /usr/share/fonts/X11/OTF
+make[2]: Leaving directory '/sources/blfs/x/font/font-misc-ethiopic-1.0.5'
+make[1]: Leaving directory '/sources/blfs/x/font/font-misc-ethiopic-1.0.5'
+/sources/blfs/x/font
+######## font-xfree86-type1-1.0.5
+/sources/blfs/x/font/font-xfree86-type1-1.0.5 /sources/blfs/x/font
+configure: WARNING: unrecognized options: --disable-static
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether make supports nested variables... (cached) yes
+checking for root directory for font files... /usr/share/fonts/X11
+checking for directory for Type1 files... ${FONTROOTDIR}/Type1
+checking for fc-cache... /usr/bin/fc-cache
+checking for mkfontdir... /usr/bin/mkfontdir
+checking for mkfontscale... /usr/bin/mkfontscale
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+make: Nothing to be done for 'all'.
+make[1]: Entering directory '/sources/blfs/x/font/font-xfree86-type1-1.0.5'
+make[1]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/fonts/X11/Type1'
+ /usr/bin/install -c -m 644 cursor.pfa '/usr/share/fonts/X11/Type1'
+make  install-data-hook
+make[2]: Entering directory '/sources/blfs/x/font/font-xfree86-type1-1.0.5'
+/usr/bin/mkfontscale /usr/share/fonts/X11/Type1
+/usr/bin/mkfontdir /usr/share/fonts/X11/Type1
+/usr/bin/fc-cache /usr/share/fonts/X11/Type1
+make[2]: Leaving directory '/sources/blfs/x/font/font-xfree86-type1-1.0.5'
+make[1]: Leaving directory '/sources/blfs/x/font/font-xfree86-type1-1.0.5'
+/sources/blfs/x/font
+'/usr/share/fonts/X11-OTF' -> '/usr/share/fonts/X11/OTF'
+'/usr/share/fonts/X11-TTF' -> '/usr/share/fonts/X11/TTF'

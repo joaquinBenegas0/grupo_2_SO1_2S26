@@ -1,0 +1,291 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/libdrm-2.4.134
+Build dir: /sources/blfs/x/libdrm-2.4.134/build
+Build type: native build
+Project name: libdrm
+Project version: 2.4.134
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Run-time dependency threads found: YES
+Checking for function "secure_getenv" : YES 
+Program symbols-check.py found: YES (/usr/bin/python3.14 /sources/blfs/x/libdrm-2.4.134/symbols-check.py)
+Program nm found: YES (/usr/bin/nm)
+Program python3 found: YES (/usr/bin/python3.14)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency atomic_ops found: NO  (tried pkg-config and cmake)
+Checking if "Intel Atomics" links: YES 
+Run-time dependency pciaccess found: YES 0.19
+Checking for function "dlsym" : YES 
+Checking for function "clock_gettime" : YES 
+Check usable header "sys/select.h" : YES 
+Check usable header "alloca.h" : YES 
+Header "sys/sysmacros.h" has symbol "major" : YES 
+Header "sys/sysmacros.h" has symbol "minor" : YES 
+Header "sys/sysmacros.h" has symbol "makedev" : YES 
+Header "sys/mkdev.h" has symbol "major" : NO 
+Checking for function "open_memstream" : YES 
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Werror=undef: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wpacked: YES 
+Compiler for C supports arguments -Wswitch-enum: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wstrict-aliasing=2: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Winline: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wno-attributes: YES 
+Compiler for C supports arguments -Wno-long-long: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Run-time dependency cairo found: NO  (tried pkg-config and cmake)
+Dependency valgrind for host machine skipped: feature valgrind disabled
+Program rst2man rst2man.py found: NO
+Compiler for C supports function attribute visibility:hidden: YES 
+Configuring config.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Program tests/gen4-3d.batch.sh found: YES (/sources/blfs/x/libdrm-2.4.134/intel/tests/gen4-3d.batch.sh)
+Program tests/gm45-3d.batch.sh found: YES (/sources/blfs/x/libdrm-2.4.134/intel/tests/gm45-3d.batch.sh)
+Program tests/gen5-3d.batch.sh found: YES (/sources/blfs/x/libdrm-2.4.134/intel/tests/gen5-3d.batch.sh)
+Program tests/gen6-3d.batch.sh found: YES (/sources/blfs/x/libdrm-2.4.134/intel/tests/gen6-3d.batch.sh)
+Program tests/gen7-3d.batch.sh found: YES (/sources/blfs/x/libdrm-2.4.134/intel/tests/gen7-3d.batch.sh)
+Program tests/gen7-2d-copy.batch.sh found: YES (/sources/blfs/x/libdrm-2.4.134/intel/tests/gen7-2d-copy.batch.sh)
+Build targets in project: 18
+
+libdrm 2.4.134
+
+    Intel         : true
+    Radeon        : true
+    AMDGPU        : true
+    Nouveau       : true
+    vmwgfx        : true
+    OMAP          : false
+    Freedreno     : false
+    Freedreon-kgsl: false
+    Tegra         : false
+    Etnaviv       : false
+    EXYNOS        : false
+    VC4           : false
+
+  User defined options
+    buildtype     : release
+    prefix        : /usr
+    udev          : true
+    valgrind      : disabled
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/68] Generating format_mod_static_table with a custom command
+[2/68] Compiling C object intel/libdrm_intel.so.1.134.0.p/mm.c.o
+[3/68] Compiling C object intel/libdrm_intel.so.1.134.0.p/intel_bufmgr.c.o
+In file included from ../intel/intel_bufmgr.c:34:
+../include/drm/i915_drm.h:2233:1: warning: packed attribute is unnecessary for 'i915_context_engines_load_balance' [-Wpacked]
+ 2233 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2271:1: warning: packed attribute is unnecessary for 'i915_context_engines_bond' [-Wpacked]
+ 2271 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2399:1: warning: packed attribute is unnecessary for 'i915_context_engines_parallel_submit' [-Wpacked]
+ 2399 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2473:1: warning: packed attribute is unnecessary for 'i915_context_param_engines' [-Wpacked]
+ 2473 | } __attribute__((packed));
+      | ^
+[4/68] Compiling C object libdrm.so.2.134.0.p/xf86drmRandom.c.o
+[5/68] Compiling C object libdrm.so.2.134.0.p/xf86drmHash.c.o
+[6/68] Compiling C object nouveau/libdrm_nouveau.so.2.134.0.p/pushbuf.c.o
+[7/68] Compiling C object libdrm.so.2.134.0.p/xf86drmSL.c.o
+[8/68] Compiling C object intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_fake.c.o
+In file included from ../intel/intel_bufmgr_fake.c:47:
+../include/drm/i915_drm.h:2233:1: warning: packed attribute is unnecessary for 'i915_context_engines_load_balance' [-Wpacked]
+ 2233 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2271:1: warning: packed attribute is unnecessary for 'i915_context_engines_bond' [-Wpacked]
+ 2271 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2399:1: warning: packed attribute is unnecessary for 'i915_context_engines_parallel_submit' [-Wpacked]
+ 2399 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2473:1: warning: packed attribute is unnecessary for 'i915_context_param_engines' [-Wpacked]
+ 2473 | } __attribute__((packed));
+      | ^
+[9/68] Compiling C object nouveau/libdrm_nouveau.so.2.134.0.p/bufctx.c.o
+[10/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_asic_id.c.o
+[11/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_bo.c.o
+[12/68] Compiling C object nouveau/libdrm_nouveau.so.2.134.0.p/nouveau.c.o
+../nouveau/nouveau.c: In function 'nouveau_object_init':
+../nouveau/nouveau.c:279:17: warning: 'memcpy' forming offset 4294967295 is out of the bounds [0, 4294967295] [-Warray-bounds=]
+  279 |                 memcpy(data, args->new.data, size);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[13/68] Compiling C object nouveau/libdrm_nouveau.so.2.134.0.p/abi16.c.o
+[14/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_device.c.o
+[15/68] Compiling C object libdrm.so.2.134.0.p/xf86drmMode.c.o
+[16/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vm.c.o
+[17/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/handle_table.c.o
+[18/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_cs.c.o
+[19/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_userq.c.o
+[20/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_gpu_info.c.o
+[21/68] Compiling C object amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vamgr.c.o
+[22/68] Compiling C object tests/util/libutil.a.p/format.c.o
+[23/68] Compiling C object intel/test_decode.p/test_decode.c.o
+[24/68] Compiling C object libdrm.so.2.134.0.p/xf86drm.c.o
+../xf86drm.c: In function 'drmOpenDevice':
+../xf86drm.c:849:21: warning: variable 'devmode' set but not used [-Wunused-but-set-variable=]
+  849 |     mode_t          devmode = DRM_DEV_MODE, serv_mode;
+      |                     ^~~~~~~
+[25/68] Compiling C object radeon/libdrm_radeon.so.1.134.0.p/radeon_bo_gem.c.o
+[26/68] Compiling C object radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_space.c.o
+[27/68] Compiling C object radeon/libdrm_radeon.so.1.134.0.p/radeon_bo.c.o
+[28/68] Compiling C object radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_gem.c.o
+[29/68] Linking target libdrm.so.2.134.0
+[30/68] Compiling C object intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_gem.c.o
+In file included from ../intel/intel_bufmgr_gem.c:62:
+../include/drm/i915_drm.h:2233:1: warning: packed attribute is unnecessary for 'i915_context_engines_load_balance' [-Wpacked]
+ 2233 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2271:1: warning: packed attribute is unnecessary for 'i915_context_engines_bond' [-Wpacked]
+ 2271 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2399:1: warning: packed attribute is unnecessary for 'i915_context_engines_parallel_submit' [-Wpacked]
+ 2399 | } __attribute__((packed));
+      | ^
+../include/drm/i915_drm.h:2473:1: warning: packed attribute is unnecessary for 'i915_context_param_engines' [-Wpacked]
+ 2473 | } __attribute__((packed));
+      | ^
+[31/68] Compiling C object tests/util/libutil.a.p/kms.c.o
+[32/68] Compiling C object radeon/libdrm_radeon.so.1.134.0.p/radeon_cs.c.o
+[33/68] Compiling C object tests/modeprint/modeprint.p/modeprint.c.o
+[34/68] Generating symbol file libdrm.so.2.134.0.p/libdrm.so.2.134.0.symbols
+[35/68] Compiling C object tests/proptest/proptest.p/proptest.c.o
+[36/68] Compiling C object tests/modetest/modetest.p/cursor.c.o
+[37/68] Linking target nouveau/libdrm_nouveau.so.2.134.0
+[38/68] Compiling C object tests/modetest/modetest.p/buffers.c.o
+[39/68] Compiling C object intel/libdrm_intel.so.1.134.0.p/intel_decode.c.o
+[40/68] Linking target amdgpu/libdrm_amdgpu.so.1.134.0
+[41/68] Compiling C object tests/vbltest/vbltest.p/vbltest.c.o
+[42/68] Compiling C object tests/radeon/radeon_ttm.p/rbo.c.o
+[43/68] Generating symbol file nouveau/libdrm_nouveau.so.2.134.0.p/libdrm_nouveau.so.2.134.0.symbols
+[44/68] Compiling C object tests/radeon/radeon_ttm.p/radeon_ttm.c.o
+[45/68] Generating symbol file amdgpu/libdrm_amdgpu.so.1.134.0.p/libdrm_amdgpu.so.1.134.0.symbols
+[46/68] Compiling C object tests/nouveau/threaded.p/threaded.c.o
+[47/68] Compiling C object tests/drmsl.p/drmsl.c.o
+[48/68] Linking target intel/libdrm_intel.so.1.134.0
+[49/68] Compiling C object tests/drmdevice.p/drmdevice.c.o
+[50/68] Linking target tests/radeon/radeon_ttm
+[51/68] Linking target tests/drmsl
+[52/68] Linking target tests/drmdevice
+[53/68] Compiling C object tests/amdgpu/amdgpu_stress.p/amdgpu_stress.c.o
+[54/68] Compiling C object tests/hash.p/hash.c.o
+[55/68] Generating symbol file intel/libdrm_intel.so.1.134.0.p/libdrm_intel.so.1.134.0.symbols
+[56/68] Linking target tests/amdgpu/amdgpu_stress
+[57/68] Linking target tests/nouveau/threaded
+[58/68] Linking target intel/test_decode
+[59/68] Linking target tests/hash
+[60/68] Compiling C object radeon/libdrm_radeon.so.1.134.0.p/radeon_surface.c.o
+In function 'cik_surface_init_2d_miptrees',
+    inlined from 'cik_surface_init' at ../radeon/radeon_surface.c:2379:13:
+../radeon/radeon_surface.c:2322:13: warning: 'stencil_tile_mode' may be used uninitialized [-Wmaybe-uninitialized]
+ 2322 |         r = cik_surface_init_2d(surf_man, surf, surf->stencil_level, 1, stencil_tile_mode,
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2323 |                                 surf->stencil_tile_split, num_pipes, num_banks,
+      |                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2324 |                                 surf->bo_size, 0);
+      |                                 ~~~~~~~~~~~~~~~~~
+../radeon/radeon_surface.c: In function 'cik_surface_init':
+../radeon/radeon_surface.c:2333:31: note: 'stencil_tile_mode' was declared here
+ 2333 |     unsigned mode, tile_mode, stencil_tile_mode;
+      |                               ^~~~~~~~~~~~~~~~~
+In function 'si_surface_init_2d_miptrees',
+    inlined from 'si_surface_init' at ../radeon/radeon_surface.c:1774:13:
+../radeon/radeon_surface.c:1719:13: warning: 'stencil_tile_mode' may be used uninitialized [-Wmaybe-uninitialized]
+ 1719 |         r = si_surface_init_2d(surf_man, surf, surf->stencil_level, 1, stencil_tile_mode, num_pipes, num_banks, surf->stencil_tile_split, surf->bo_size, 0);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../radeon/radeon_surface.c: In function 'si_surface_init':
+../radeon/radeon_surface.c:1728:31: note: 'stencil_tile_mode' was declared here
+ 1728 |     unsigned mode, tile_mode, stencil_tile_mode;
+      |                               ^~~~~~~~~~~~~~~~~
+[61/68] Linking target radeon/libdrm_radeon.so.1.134.0
+[62/68] Compiling C object tests/util/libutil.a.p/pattern.c.o
+[63/68] Linking static target tests/util/libutil.a
+[64/68] Linking target tests/proptest/proptest
+[65/68] Linking target tests/modeprint/modeprint
+[66/68] Linking target tests/vbltest/vbltest
+[67/68] Compiling C object tests/modetest/modetest.p/modetest.c.o
+[68/68] Linking target tests/modetest/modetest
+[0/1] Installing files
+Installing libdrm.so.2.134.0 to /usr/lib
+Installing intel/libdrm_intel.so.1.134.0 to /usr/lib
+Installing nouveau/libdrm_nouveau.so.2.134.0 to /usr/lib
+Installing radeon/libdrm_radeon.so.1.134.0 to /usr/lib
+Installing amdgpu/libdrm_amdgpu.so.1.134.0 to /usr/lib
+Installing /sources/blfs/x/libdrm-2.4.134/libsync.h to /usr/include
+Installing /sources/blfs/x/libdrm-2.4.134/xf86drm.h to /usr/include
+Installing /sources/blfs/x/libdrm-2.4.134/xf86drmMode.h to /usr/include
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/drm_fourcc.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/drm_mode.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/drm_sarea.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/i915_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/mach64_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/mga_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/msm_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/nouveau_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/qxl_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/r128_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/radeon_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/amdgpu_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/savage_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/sis_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/tegra_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/vc4_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/via_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/virtgpu_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/include/drm/vmwgfx_drm.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/intel/intel_bufmgr.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/intel/intel_aub.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/intel/intel_debug.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nouveau.h to /usr/include/libdrm/nouveau
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/class.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/cl0080.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/cl9097.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/if0002.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/if0003.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/ioctl.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/nouveau/nvif/unpack.h to /usr/include/libdrm/nouveau/nvif
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_bo.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_cs.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_surface.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_bo_gem.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_cs_gem.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_bo_int.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/radeon_cs_int.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/radeon/r600_pci_ids.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/amdgpu/amdgpu.h to /usr/include/libdrm
+Installing /sources/blfs/x/libdrm-2.4.134/build/meson-private/libdrm.pc to /usr/lib/pkgconfig
+Installing /sources/blfs/x/libdrm-2.4.134/build/meson-private/libdrm_intel.pc to /usr/lib/pkgconfig
+Installing /sources/blfs/x/libdrm-2.4.134/build/meson-private/libdrm_nouveau.pc to /usr/lib/pkgconfig
+Installing /sources/blfs/x/libdrm-2.4.134/build/meson-private/libdrm_radeon.pc to /usr/lib/pkgconfig
+Installing /sources/blfs/x/libdrm-2.4.134/build/meson-private/libdrm_amdgpu.pc to /usr/lib/pkgconfig
+Installing /sources/blfs/x/libdrm-2.4.134/data/amdgpu.ids to /usr/share/libdrm
+Installing symlink pointing to libdrm.so.2.134.0 to /usr/lib/libdrm.so.2
+Installing symlink pointing to libdrm.so.2 to /usr/lib/libdrm.so
+Installing symlink pointing to libdrm_intel.so.1.134.0 to /usr/lib/libdrm_intel.so.1
+Installing symlink pointing to libdrm_intel.so.1 to /usr/lib/libdrm_intel.so
+Installing symlink pointing to libdrm_nouveau.so.2.134.0 to /usr/lib/libdrm_nouveau.so.2
+Installing symlink pointing to libdrm_nouveau.so.2 to /usr/lib/libdrm_nouveau.so
+Installing symlink pointing to libdrm_radeon.so.1.134.0 to /usr/lib/libdrm_radeon.so.1
+Installing symlink pointing to libdrm_radeon.so.1 to /usr/lib/libdrm_radeon.so
+Installing symlink pointing to libdrm_amdgpu.so.1.134.0 to /usr/lib/libdrm_amdgpu.so.1
+Installing symlink pointing to libdrm_amdgpu.so.1 to /usr/lib/libdrm_amdgpu.so

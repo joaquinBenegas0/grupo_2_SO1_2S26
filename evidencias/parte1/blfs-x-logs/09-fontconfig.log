@@ -1,0 +1,866 @@
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking for sys/param.h... yes
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for gcc option to support large files... none needed
+checking whether ln -s works... yes
+checking whether make sets $(MAKE)... (cached) yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for a Python interpreter with version >= 3... python3
+checking for python3... /usr/bin/python3
+checking for python3 version... 3.14
+checking for python3 platform... linux
+checking for GNU default python3 prefix... ${prefix}
+checking for GNU default python3 exec_prefix... ${exec_prefix}
+checking for python3 script directory (pythondir)... ${PYTHON_PREFIX}/lib/python3.14/site-packages
+checking for python3 extension module directory (pyexecdir)... ${PYTHON_EXEC_PREFIX}/lib/python3.14/site-packages
+checking for RM macro... rm -f
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking whether NLS is requested... yes
+checking for msgfmt... /usr/bin/msgfmt
+checking for gmsgfmt... /usr/bin/msgfmt
+checking for xgettext... /usr/bin/xgettext
+checking for msgmerge... /usr/bin/msgmerge
+checking for ld used by gcc... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking for shared library run path origin... done
+checking how to run the C preprocessor... gcc -E
+checking for egrep -e... (cached) /usr/bin/grep -E
+checking for CFPreferencesCopyAppValue... no
+checking for CFLocaleCopyCurrent... no
+checking for GNU gettext in libc... yes
+checking whether to use NLS... yes
+checking where the gettext function comes from... libc
+checking for gcc options to detect undeclared functions... none needed
+checking for gcc options to ignore future-version functions... none needed
+checking whether __SUNPRO_C is declared... no
+checking for dirent.h that defines DIR... yes
+checking for library containing opendir... none required
+checking for egrep... (cached) /usr/bin/grep -E
+checking for dirent.h... yes
+checking for fcntl.h... yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for unistd.h... (cached) yes
+checking for sys/statvfs.h... yes
+checking for sys/vfs.h... yes
+checking for sys/statfs.h... yes
+checking for sys/param.h... (cached) yes
+checking for sys/mount.h... yes
+checking for stdint types... stdint.h (shortcircuit)
+make use of stdint.h in src/fcstdint.h (assuming C99 compatible system)
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for flexible array members... yes
+checking for pid_t... yes
+./configure: line 19613: AX_FUNC_SNPRINTF: command not found
+checking for vprintf... yes
+checking for getpagesize... yes
+checking for working mmap... yes
+checking for link... yes
+checking for symlink... yes
+checking for mkstemp... yes
+checking for _mktemp_s... no
+checking for mkdtemp... yes
+checking for getopt... yes
+checking for getopt_long... yes
+checking for getprogname... no
+checking for getexecname... no
+checking for rand... yes
+checking for random... yes
+checking for lrand48... yes
+checking for random_r... yes
+checking for rand_r... yes
+checking for readlink... yes
+checking for fstatvfs... yes
+checking for fstatfs... yes
+checking for lstat... yes
+checking for strerror... yes
+checking for strerror_r... yes
+checking for strdup... yes
+checking for vasprintf... yes
+checking for uselocale... yes
+checking whether mkostemp is declared... yes
+checking for library containing fabs... -lm
+checking for posix_fadvise in fcntl.h... fcntl.h
+checking for struct stat.st_mtim... yes
+checking for struct statvfs.f_basetype... no
+checking for struct statvfs.f_fstypename... no
+checking for struct statfs.f_flags... yes
+checking for struct statfs.f_fstypename... no
+checking for struct dirent.d_type... yes
+checking The type of len parameter of gperf hash/lookup function... size_t
+checking for va_copy() function... yes
+checking Whether vsnprintf is C99-compliant... yes
+checking for FREETYPE... yes
+checking for FT_Get_BDF_Property... yes
+checking for FT_Get_PS_Font_Info... yes
+checking for FT_Has_PS_Glyph_Names... yes
+checking for FT_Get_X11_Font_Format... yes
+checking for FT_Done_MM_Var... yes
+checking for EXPAT... yes
+checking for expat.h... yes
+checking for XML_SetDoctypeDeclHandler... yes
+checking for JSONC... no
+checking stdatomic.h atomic primitives... true
+checking for Intel atomic primitives... true
+checking for Solaris atomic operations... false
+checking if compiler needs -Werror to reject unknown flags... no
+checking for the pthreads library -lpthreads... no
+checking whether pthreads work without any flags... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking if more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for docbook2html... no
+checking whether byte ordering is bigendian... no
+checking size of void *... 8
+checking alignment of double... 8
+checking alignment of void *... 8
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating fontconfig/Makefile
+config.status: creating fc-lang/Makefile
+config.status: creating fc-case/Makefile
+config.status: creating src/Makefile
+config.status: creating conf.d/Makefile
+config.status: creating fc-cache/Makefile
+config.status: creating fc-cat/Makefile
+config.status: creating fc-conflist/Makefile
+config.status: creating fc-const/Makefile
+config.status: creating fc-genconf/Makefile
+config.status: creating fc-genericfamily/Makefile
+config.status: creating fc-list/Makefile
+config.status: creating fc-match/Makefile
+config.status: creating fc-pattern/Makefile
+config.status: creating fc-query/Makefile
+config.status: creating fc-scan/Makefile
+config.status: creating fc-validate/Makefile
+config.status: creating fontconfig/fontconfig.h
+config.status: creating doc/Makefile
+config.status: creating doc/cache-version.sgml
+config.status: creating doc/version.sgml
+config.status: creating its/Makefile
+config.status: creating po/Makefile.in
+config.status: creating po-conf/Makefile.in
+config.status: creating test/Makefile
+config.status: creating fontconfig.pc
+config.status: creating fontconfig-zip
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing po-directories commands
+config.status: creating po/POTFILES
+config.status: creating po/Makefile
+config.status: creating po-conf/POTFILES
+config.status: creating po-conf/Makefile
+config.status: executing src/fcstdint.h commands
+config.status: creating src/fcstdint.h : _FONTCONFIG_SRC_FCSTDINT_H
+  GEN      .gitignore
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/doc'
+  GEN      .gitignore
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/doc'
+make  all-recursive
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3'
+Making all in fontconfig
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fontconfig'
+  GEN      .gitignore
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fontconfig'
+Making all in fc-case
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+  GEN      fcalias.h
+  GEN      fcaliastail.h
+  GEN      .gitignore
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+  GEN      fccase.h
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+Making all in fc-lang
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+  GEN      fcalias.h
+  GEN      fcaliastail.h
+  GEN      ../conf.d/35-lang-normalize.conf
+  GEN      .gitignore
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+  GEN      fclang.h
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+Making all in fc-const
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-const'
+  GEN      fcconst.h
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-const'
+Making all in fc-genericfamily
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+  GEN      stamp-fcgenericfamily.gperf
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+  GEN      fcgenericfamily.h
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[3]: Nothing to be done for 'all-am'.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+Making all in src
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/src'
+  GEN      fcftalias.h
+  GEN      fcalias.h
+  GEN      stamp-fcstdint
+  GEN      stamp-fcobjshash.gperf
+  GEN      .gitignore
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/src'
+  GEN      stamp-fcobjshash.gperf
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/src'
+  GEN      fcobjshash.h
+config.status: executing src/fcstdint.h commands
+config.status: creating src/fcstdint.h : _FONTCONFIG_SRC_FCSTDINT_H
+config.status: src/fcstdint.h is unchanged
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/src'
+  CC       fcarch.o
+  CC       fcatomic.lo
+  CC       fccache.lo
+  CC       fccfg.lo
+  CC       fccharset.lo
+  CC       fccompat.lo
+  CC       fcdbg.lo
+  CC       fcdefault.lo
+  CC       fcdir.lo
+  CC       fcformat.lo
+  CC       fcfreetype.lo
+  CC       fcfs.lo
+  CC       fcgenericalias.lo
+  CC       fcptrlist.lo
+  CC       fchash.lo
+  CC       fcinit.lo
+  CC       fclang.lo
+  CC       fclist.lo
+  CC       fcmatch.lo
+  CC       fcmatrix.lo
+  CC       fcname.lo
+  CC       fcobjs.lo
+  CC       fcpat.lo
+  CC       fcrange.lo
+  CC       fcserialize.lo
+  CC       fcstat.lo
+  CC       fcstr.lo
+  CC       fcweight.lo
+  CC       fcxml.lo
+  CC       ftglue.lo
+  CCLD     fcarch
+  CCLD     libfontconfig.la
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/src'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/src'
+Making all in fc-cache
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-cache'
+  CC       fc-cache.o
+  GEN      .gitignore
+  CCLD     fc-cache
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-cache'
+Making all in fc-cat
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-cat'
+  CC       fc-cat.o
+  GEN      .gitignore
+  CCLD     fc-cat
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-cat'
+Making all in fc-conflist
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-conflist'
+  CC       fc-conflist.o
+  GEN      .gitignore
+  CCLD     fc-conflist
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-conflist'
+Making all in fc-list
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-list'
+  CC       fc-list.o
+  GEN      .gitignore
+  CCLD     fc-list
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-list'
+Making all in fc-match
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-match'
+  CC       fc-match.o
+  GEN      .gitignore
+  CCLD     fc-match
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-match'
+Making all in fc-pattern
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-pattern'
+  CC       fc-pattern.o
+  GEN      .gitignore
+  CCLD     fc-pattern
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-pattern'
+Making all in fc-query
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-query'
+  CC       fc-query.o
+  GEN      .gitignore
+  CCLD     fc-query
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-query'
+Making all in fc-scan
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-scan'
+  CC       fc-scan.o
+  GEN      .gitignore
+  CCLD     fc-scan
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-scan'
+Making all in fc-validate
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-validate'
+  CC       fc-validate.o
+  GEN      .gitignore
+  CCLD     fc-validate
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-validate'
+Making all in conf.d
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+sed "s|\@TEMPLATEDIR\@|/usr/share/fontconfig/conf.avail|" README.in > README
+  GEN      .gitignore
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[3]: Nothing to be done for 'all-am'.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+Making all in its
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/its'
+  GEN      .gitignore
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/its'
+Making all in po
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po'
+make fontconfig.pot-update
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po'
+sed -e '/^#/d' remove-potcdate.sin > t-remove-potcdate.sed
+mv t-remove-potcdate.sed remove-potcdate.sed
+package_gnu="no"; \
+test -n "$package_gnu" || { \
+  if { if (LC_ALL=C find --version) 2>/dev/null | grep GNU >/dev/null; then \
+	 LC_ALL=C find -L .. -maxdepth 1 -type f \
+		       -size -10000000c -exec grep 'GNU fontconfig' \
+		       /dev/null '{}' ';' 2>/dev/null; \
+       else \
+	 LC_ALL=C grep 'GNU fontconfig' ../* 2>/dev/null; \
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n 'https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new' || test 'https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address='https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new'; \
+else \
+  msgid_bugs_address='https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new'; \
+fi; \
+case `/usr/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /usr/bin/xgettext --default-domain=fontconfig --directory=.. \
+      --add-comments=TRANSLATORS: --keyword=_ --keyword=N_  \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Fontconfig Author(s)' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+    ;; \
+  *) \
+    /usr/bin/xgettext --default-domain=fontconfig --directory=.. \
+      --add-comments=TRANSLATORS: --keyword=_ --keyword=N_  \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Fontconfig Author(s)' \
+      --package-name="${package_prefix}fontconfig" \
+      --package-version='2.18.3' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+    ;; \
+esac
+test ! -f fontconfig.po || { \
+  if test -f ./fontconfig.pot-header; then \
+    sed -e '1,/^#$/d' < fontconfig.po > fontconfig.1po && \
+    cat ./fontconfig.pot-header fontconfig.1po > fontconfig.po; \
+    rm -f fontconfig.1po; \
+  fi; \
+  if test -f ./fontconfig.pot; then \
+    sed -f remove-potcdate.sed < ./fontconfig.pot > fontconfig.1po && \
+    sed -f remove-potcdate.sed < fontconfig.po > fontconfig.2po && \
+    if cmp fontconfig.1po fontconfig.2po >/dev/null 2>&1; then \
+      rm -f fontconfig.1po fontconfig.2po fontconfig.po; \
+    else \
+      rm -f fontconfig.1po fontconfig.2po ./fontconfig.pot && \
+      mv fontconfig.po ./fontconfig.pot; \
+    fi; \
+  else \
+    mv fontconfig.po ./fontconfig.pot; \
+  fi; \
+}
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po'
+test ! -f ./fontconfig.pot || \
+  test -z "ka.gmo zh_CN.gmo" || make ka.gmo zh_CN.gmo
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po'
+/usr/bin/msgmerge --update  --lang=ka ka.po fontconfig.pot
+/usr/bin/msgmerge --update  --lang=zh_CN zh_CN.po fontconfig.pot
+......................................... done.
+. done.
+rm -f zh_CN.gmo && /usr/bin/msgfmt -c --statistics --verbose -o zh_CN.gmo zh_CN.po
+rm -f ka.gmo && /usr/bin/msgfmt -c --statistics --verbose -o ka.gmo ka.po
+zh_CN.po: 103 translated messages, 10 fuzzy translations.
+ka.po: 112 translated messages, 1 fuzzy translation.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po'
+touch stamp-po
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po'
+Making all in po-conf
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+make fontconfig-conf.pot-update
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+sed -e '/^#/d' remove-potcdate.sin > t-remove-potcdate.sed
+mv t-remove-potcdate.sed remove-potcdate.sed
+package_gnu="no"; \
+test -n "$package_gnu" || { \
+  if { if (LC_ALL=C find --version) 2>/dev/null | grep GNU >/dev/null; then \
+	 LC_ALL=C find -L .. -maxdepth 1 -type f \
+		       -size -10000000c -exec grep 'GNU fontconfig' \
+		       /dev/null '{}' ';' 2>/dev/null; \
+       else \
+	 LC_ALL=C grep 'GNU fontconfig' ../* 2>/dev/null; \
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n 'https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new' || test 'https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address='https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new'; \
+else \
+  msgid_bugs_address='https://gitlab.freedesktop.org/fontconfig/fontconfig/issues/new'; \
+fi; \
+case `/usr/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /usr/bin/xgettext --default-domain=fontconfig-conf --directory=.. \
+      --add-comments=TRANSLATORS: --keyword=_ --keyword=N_  \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Fontconfig Author(s)' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+    ;; \
+  *) \
+    /usr/bin/xgettext --default-domain=fontconfig-conf --directory=.. \
+      --add-comments=TRANSLATORS: --keyword=_ --keyword=N_  \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Fontconfig Author(s)' \
+      --package-name="${package_prefix}fontconfig" \
+      --package-version='2.18.3' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+    ;; \
+esac
+test ! -f fontconfig-conf.po || { \
+  if test -f ./fontconfig-conf.pot-header; then \
+    sed -e '1,/^#$/d' < fontconfig-conf.po > fontconfig-conf.1po && \
+    cat ./fontconfig-conf.pot-header fontconfig-conf.1po > fontconfig-conf.po; \
+    rm -f fontconfig-conf.1po; \
+  fi; \
+  if test -f ./fontconfig-conf.pot; then \
+    sed -f remove-potcdate.sed < ./fontconfig-conf.pot > fontconfig-conf.1po && \
+    sed -f remove-potcdate.sed < fontconfig-conf.po > fontconfig-conf.2po && \
+    if cmp fontconfig-conf.1po fontconfig-conf.2po >/dev/null 2>&1; then \
+      rm -f fontconfig-conf.1po fontconfig-conf.2po fontconfig-conf.po; \
+    else \
+      rm -f fontconfig-conf.1po fontconfig-conf.2po ./fontconfig-conf.pot && \
+      mv fontconfig-conf.po ./fontconfig-conf.pot; \
+    fi; \
+  else \
+    mv fontconfig-conf.po ./fontconfig-conf.pot; \
+  fi; \
+}
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+test ! -f ./fontconfig-conf.pot || \
+  test -z "ka.gmo zh_CN.gmo" || make ka.gmo zh_CN.gmo
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+/usr/bin/msgmerge --update  --lang=ka ka.po fontconfig-conf.pot
+/usr/bin/msgmerge --update  --lang=zh_CN zh_CN.po fontconfig-conf.pot
+................. done.
+.... done.
+rm -f zh_CN.gmo && /usr/bin/msgfmt -c --statistics --verbose -o zh_CN.gmo zh_CN.po
+rm -f ka.gmo && /usr/bin/msgfmt -c --statistics --verbose -o ka.gmo ka.po
+zh_CN.po: 28 translated messages, 3 fuzzy translations, 2 untranslated messages.
+ka.po: 28 translated messages, 3 fuzzy translations, 2 untranslated messages.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+touch stamp-po
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+Making all in test
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/test'
+cp ./out.expected-no-long-family-names ./out.expected
+  GEN      .gitignore
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/test'
+  CC       test-pthread.o
+  CC       test-crbug1004254.o
+  CC       test_bz89617-test-bz89617.o
+  CC       test-bz96676.o
+  CC       test-bz131804.o
+  CC       test-migration.o
+  CC       test-name-parse.o
+  CC       test-bz106618.o
+  CC       test_bz106632-test-bz106632.o
+  CC       test-issue107.o
+  CC       test-bz1744377.o
+  CC       test-issue180.o
+  CC       test-filter.o
+  CC       test-family-matching.o
+  CCLD     test-pthread
+  CCLD     test-crbug1004254
+  CCLD     test-bz89617
+  CCLD     test-bz131804
+  CCLD     test-migration
+  CCLD     test-bz96676
+  CCLD     test-name-parse
+  CCLD     test-bz106618
+  CCLD     test-bz106632
+  CCLD     test-issue107
+  CCLD     test-bz1744377
+  CCLD     test-issue180
+  CCLD     test-family-matching
+  CCLD     test-filter
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3'
+Making install in fontconfig
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fontconfig'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fontconfig'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/include/fontconfig'
+ /usr/bin/install -c -m 644 fontconfig.h fcfreetype.h fcprivate.h '/usr/include/fontconfig'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fontconfig'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fontconfig'
+Making install in fc-case
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-case'
+Making install in fc-lang
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-lang'
+Making install in fc-const
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-const'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-const'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-const'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-const'
+Making install in fc-genericfamily
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-genericfamily'
+Making install in src
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/src'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/src'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/src'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libfontconfig.la '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libfontconfig.so.1.16.1 /usr/lib/libfontconfig.so.1.16.1
+libtool: install: (cd /usr/lib && { ln -s -f libfontconfig.so.1.16.1 libfontconfig.so.1 || { rm -f libfontconfig.so.1 && ln -s libfontconfig.so.1.16.1 libfontconfig.so.1; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libfontconfig.so.1.16.1 libfontconfig.so || { rm -f libfontconfig.so && ln -s libfontconfig.so.1.16.1 libfontconfig.so; }; })
+libtool: install: /usr/bin/install -c .libs/libfontconfig.lai /usr/lib/libfontconfig.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/src'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/src'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/src'
+Making install in fc-cache
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-cache'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-cache'
+/bin/sh /sources/blfs/x/fontconfig-2.18.3/install-sh -d "/var/cache/fontconfig"
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-cache '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-cache /usr/bin/fc-cache
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-cache'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-cache'
+Making install in fc-cat
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-cat'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-cat'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-cat '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-cat /usr/bin/fc-cat
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-cat'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-cat'
+Making install in fc-conflist
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-conflist'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-conflist'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-conflist '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-conflist /usr/bin/fc-conflist
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-conflist'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-conflist'
+Making install in fc-list
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-list'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-list'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-list '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-list /usr/bin/fc-list
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-list'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-list'
+Making install in fc-match
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-match'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-match'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-match '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-match /usr/bin/fc-match
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-match'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-match'
+Making install in fc-pattern
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-pattern'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-pattern'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-pattern '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-pattern /usr/bin/fc-pattern
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-pattern'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-pattern'
+Making install in fc-query
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-query'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-query'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-query '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-query /usr/bin/fc-query
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-query'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-query'
+Making install in fc-scan
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-scan'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-scan'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-scan '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-scan /usr/bin/fc-scan
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-scan'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-scan'
+Making install in fc-validate
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-validate'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/fc-validate'
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fc-validate '/usr/bin'
+libtool: install: /usr/bin/install -c .libs/fc-validate /usr/bin/fc-validate
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-validate'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/fc-validate'
+Making install in conf.d
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/etc/fonts/conf.d'
+ /usr/bin/mkdir -p '/usr/share/fontconfig/conf.avail'
+ /usr/bin/install -c -m 644 README '/etc/fonts/conf.d'
+ /usr/bin/install -c -m 644 05-reset-dirs-sample.conf 09-autohint-if-no-hinting.conf 10-autohint.conf 10-hinting-full.conf 10-hinting-medium.conf 10-hinting-none.conf 10-hinting-slight.conf 10-no-antialias.conf 10-scale-bitmap-fonts.conf 10-sub-pixel-bgr.conf 10-sub-pixel-none.conf 10-sub-pixel-rgb.conf 10-sub-pixel-vbgr.conf 10-sub-pixel-vrgb.conf 10-unhinted.conf 10-yes-antialias.conf 11-lcdfilter-default.conf 11-lcdfilter-legacy.conf 11-lcdfilter-light.conf 11-lcdfilter-none.conf 20-unhint-small-vera.conf 25-unhint-nonlatin.conf 30-metric-aliases.conf 35-lang-normalize.conf 40-nonlatin.conf 45-generic.conf 45-latin.conf 48-guessfamily.conf 48-spacing.conf 49-sansserif.conf 50-user.conf 51-local.conf 60-generic.conf 60-latin.conf 65-fonts-persian.conf 65-khmer.conf 65-nonlatin.conf 69-unifont.conf 70-no-bitmaps.conf 70-no-bitmaps-and-emoji.conf '/usr/share/fontconfig/conf.avail'
+ /usr/bin/install -c -m 644 70-no-bitmaps-except-emoji.conf 70-yes-bitmaps.conf 80-delicious.conf 90-synthetic.conf '/usr/share/fontconfig/conf.avail'
+make  install-data-hook
+make[4]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+/usr/bin/python3 ./link_confs.py /usr/share/fontconfig/conf.avail /etc/fonts/conf.d 10-hinting-slight.conf 10-scale-bitmap-fonts.conf 10-yes-antialias.conf 10-sub-pixel-none.conf 11-lcdfilter-default.conf 20-unhint-small-vera.conf 30-metric-aliases.conf 40-nonlatin.conf 45-generic.conf 45-latin.conf 48-guessfamily.conf 48-spacing.conf 49-sansserif.conf 50-user.conf 51-local.conf 60-generic.conf 60-latin.conf 65-fonts-persian.conf 65-nonlatin.conf 69-unifont.conf 80-delicious.conf 90-synthetic.conf 70-no-bitmaps-except-emoji.conf 
+make[4]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/conf.d'
+Making install in its
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/its'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/its'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/gettext/its'
+ /usr/bin/install -c -m 644 fontconfig.its fontconfig.loc '/usr/share/gettext/its'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/its'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/its'
+Making install in po
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po'
+installing ka.gmo as /usr/share/locale/ka/LC_MESSAGES/fontconfig.mo
+installing zh_CN.gmo as /usr/share/locale/zh_CN/LC_MESSAGES/fontconfig.mo
+if test "fontconfig" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po'
+Making install in po-conf
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+installing ka.gmo as /usr/share/locale/ka/LC_MESSAGES/fontconfig-conf.mo
+installing zh_CN.gmo as /usr/share/locale/zh_CN/LC_MESSAGES/fontconfig-conf.mo
+if test "fontconfig" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/po-conf'
+Making install in test
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[3]: Entering directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3/test'
+make[1]: Entering directory '/sources/blfs/x/fontconfig-2.18.3'
+make[2]: Entering directory '/sources/blfs/x/fontconfig-2.18.3'
+make[2]: Nothing to be done for 'install-exec-am'.
+sed \
+	-e 's,@FC_CACHEDIR\@,/var/cache/fontconfig,g' \
+	-e 's,@FC_DEFAULT_FONTS\@,	<dir>/usr/share/fonts</dir>,g' \
+	-e 's,@FC_FONTPATH\@,,g' \
+	-e 's,@CONFIGDIR\@,conf.d,g' \
+	-e 's,@PACKAGE\@,fontconfig,g' \
+	-e 's,@VERSION\@,2.18.3,g' \
+	./fonts.conf.in > fonts.conf.tmp && \
+mv fonts.conf.tmp fonts.conf
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/share/xml/fontconfig'
+ /usr/bin/install -c -m 644 fontconfig.pc '/usr/lib/pkgconfig'
+/bin/sh /sources/blfs/x/fontconfig-2.18.3/install-sh -d /etc/fonts /var/cache/fontconfig
+ /usr/bin/install -c -m 644 fonts.dtd '/usr/share/xml/fontconfig'
+if [ -f /etc/fonts/fonts.conf ]; then \
+  echo "backing up existing /etc/fonts/fonts.conf"; \
+  mv /etc/fonts/fonts.conf /etc/fonts/fonts.conf.bak; \
+fi
+if [ -f ./fonts.conf ]; then \
+  echo " /usr/bin/install -c -m 644 ./fonts.conf /etc/fonts/fonts.conf"; \
+  /usr/bin/install -c -m 644 ./fonts.conf /etc/fonts/fonts.conf; \
+else if [ -f fonts.conf ]; then \
+  echo " /usr/bin/install -c -m 644 fonts.conf /etc/fonts/fonts.conf"; \
+  /usr/bin/install -c -m 644 fonts.conf /etc/fonts/fonts.conf; \
+fi; fi
+ /usr/bin/install -c -m 644 ./fonts.conf /etc/fonts/fonts.conf
+fc-cache -s -f -v
+Font directories:
+	/usr/share/fonts
+/usr/share/fonts: skipping, no such directory
+/var/cache/fontconfig: cleaning cache directory
+/sources/blfs/x/fontconfig-2.18.3/fc-cache/.libs/fc-cache: succeeded
+make[2]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3'
+make[1]: Leaving directory '/sources/blfs/x/fontconfig-2.18.3'

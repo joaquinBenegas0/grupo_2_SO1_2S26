@@ -1,0 +1,60 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/libevdev-1.13.6
+Build dir: /sources/blfs/x/libevdev-1.13.6/build
+Build type: native build
+Project name: libevdev
+Project version: 1.13.6
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Library m found: YES
+Library rt found: YES
+Program libevdev/make-event-names.py found: YES (/sources/blfs/x/libevdev-1.13.6/libevdev/make-event-names.py)
+Configuring event-names.h with command
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Configuring libevdev.3 using configuration
+Dependency check for host machine skipped: feature tests disabled
+Program doxygen skipped: feature documentation disabled
+Configuring config.h using configuration
+Build targets in project: 6
+
+libevdev 1.13.6
+
+  User defined options
+    buildtype    : release
+    documentation: disabled
+    prefix       : /usr
+    tests        : disabled
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/15] Compiling C object libevdev-list-codes.p/tools_libevdev-list-codes.c.o
+[2/15] Compiling C object libevdev-events.p/tools_libevdev-events.c.o
+[3/15] Compiling C object mouse-dpi-tool.p/tools_mouse-dpi-tool.c.o
+[4/15] Compiling C object libevdev-tweak-device.p/tools_libevdev-tweak-device.c.o
+[5/15] Compiling C object libevdev.so.2.3.0.p/libevdev_libevdev-names.c.o
+[6/15] Compiling C object touchpad-edge-detector.p/tools_touchpad-edge-detector.c.o
+[7/15] Compiling C object libevdev.so.2.3.0.p/libevdev_libevdev-uinput.c.o
+[8/15] Compiling C object libevdev.so.2.3.0.p/libevdev_libevdev.c.o
+[9/15] Linking target libevdev.so.2.3.0
+[10/15] Generating symbol file libevdev.so.2.3.0.p/libevdev.so.2.3.0.symbols
+[11/15] Linking target libevdev-tweak-device
+[12/15] Linking target libevdev-events
+[13/15] Linking target mouse-dpi-tool
+[14/15] Linking target libevdev-list-codes
+[15/15] Linking target touchpad-edge-detector
+[0/1] Installing files
+Installing libevdev.so.2.3.0 to /usr/lib
+Installing touchpad-edge-detector to /usr/bin
+Installing mouse-dpi-tool to /usr/bin
+Installing libevdev-tweak-device to /usr/bin
+Installing /sources/blfs/x/libevdev-1.13.6/libevdev/libevdev.h to /usr/include/libevdev-1.0/libevdev
+Installing /sources/blfs/x/libevdev-1.13.6/libevdev/libevdev-uinput.h to /usr/include/libevdev-1.0/libevdev
+Installing /sources/blfs/x/libevdev-1.13.6/build/libevdev.3 to /usr/share/man/man3
+Installing /sources/blfs/x/libevdev-1.13.6/tools/libevdev-tweak-device.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libevdev-1.13.6/tools/touchpad-edge-detector.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libevdev-1.13.6/tools/mouse-dpi-tool.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libevdev-1.13.6/build/meson-private/libevdev.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libevdev.so.2.3.0 to /usr/lib/libevdev.so.2
+Installing symlink pointing to libevdev.so.2 to /usr/lib/libevdev.so

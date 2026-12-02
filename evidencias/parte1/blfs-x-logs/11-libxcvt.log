@@ -1,0 +1,40 @@
+The Meson build system
+Version: 1.12.0
+Source dir: /sources/blfs/x/libxcvt-0.1.3
+Build dir: /sources/blfs/x/libxcvt-0.1.3/build
+Build type: native build
+Project name: libxcvt
+Project version: 0.1.3
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Library m found: YES
+../lib/meson.build:2: WARNING: Project targets '>= 0.40.0' but uses feature introduced in '0.48.0': darwin_versions arg in shared_library.
+Configuring cvt.1 using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.5
+Build targets in project: 2
+WARNING: Project specifies a minimum meson_version '>= 0.40.0' but uses features which were added in newer versions:
+ * 0.48.0: {'darwin_versions arg in shared_library'}
+
+libxcvt 0.1.3
+
+  User defined options
+    buildtype: release
+    prefix   : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/5] Compiling C object lib/libxcvt.so.0.1.3.p/libxcvt.c.o
+[2/5] Linking target lib/libxcvt.so.0.1.3
+[3/5] Compiling C object cvt/cvt.p/cvt.c.o
+[4/5] Generating symbol file lib/libxcvt.so.0.1.3.p/libxcvt.so.0.1.3.symbols
+[5/5] Linking target cvt/cvt
+[0/1] Installing files
+Installing lib/libxcvt.so.0.1.3 to /usr/lib
+Installing cvt/cvt to /usr/bin
+Installing /sources/blfs/x/libxcvt-0.1.3/include/libxcvt/libxcvt.h to /usr/include/libxcvt
+Installing /sources/blfs/x/libxcvt-0.1.3/include/libxcvt/libxcvt_mode.h to /usr/include/libxcvt
+Installing /sources/blfs/x/libxcvt-0.1.3/build/man/cvt.1 to /usr/share/man/man1
+Installing /sources/blfs/x/libxcvt-0.1.3/build/meson-private/libxcvt.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libxcvt.so.0.1.3 to /usr/lib/libxcvt.so.0
+Installing symlink pointing to libxcvt.so.0 to /usr/lib/libxcvt.so

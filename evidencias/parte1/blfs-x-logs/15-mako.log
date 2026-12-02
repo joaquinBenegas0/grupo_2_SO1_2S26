@@ -1,0 +1,14 @@
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: Mako
+  Building wheel for Mako (pyproject.toml): started
+  Building wheel for Mako (pyproject.toml): finished with status 'done'
+  Created wheel for Mako: filename=mako-1.4.1-py3-none-any.whl size=80273 sha256=a5175e9ee83cb95607bab5487b79e5b9eadb76122e3ef79e456ea98cac0be920
+  Stored in directory: /tmp/pip-ephem-wheel-cache-2ofimzec/wheels/4d/be/ce/d6beb1d1caa57b210a9d400ef8c1337b18a76d07301e0c26c3
+Successfully built Mako
+Looking in links: dist
+Processing ./dist/mako-1.4.1-py3-none-any.whl
+Requirement already satisfied: MarkupSafe>=2.0 in /usr/lib/python3.14/site-packages (from Mako) (3.0.3)
+Installing collected packages: Mako
+Successfully installed Mako-1.4.1

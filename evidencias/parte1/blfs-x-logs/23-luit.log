@@ -1,0 +1,139 @@
+configure: loading site script /usr/share/config.site
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+Configuring for linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+(cached) Configuring for linux-gnu
+checking for gcc... gcc
+checking for C compiler default output... a.out
+checking whether the C compiler works... yes
+checking whether we are cross compiling... no
+checking for executable suffix... 
+checking for object suffix... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking version of gcc... 16.2.0
+checking if this is really Intel C compiler... no
+checking if this is really Clang C compiler... no
+checking for gcc option to accept ANSI C... none needed
+checking $CFLAGS variable... ok
+checking $CC variable... ok
+checking for ggrep... no
+checking for grep... grep
+checking for egrep... grep -E
+checking how to run the C preprocessor... gcc -E
+checking for a BSD compatible install... /usr/bin/install -c
+checking for lint... no
+checking for cppcheck... no
+checking for splint... no
+checking if filesystem supports mixed-case filenames... yes
+checking for exctags... no
+checking for ctags... no
+checking for exetags... no
+checking for etags... no
+checking for ctags... no
+checking for etags... no
+checking for an ANSI C-conforming const... yes
+checking if the POSIX test-macros are already defined... no
+checking if this is the GNU C library... yes
+checking if _DEFAULT_SOURCE can be used as a basis... yes
+checking if _XOPEN_SOURCE=600 works with _DEFAULT_SOURCE... yes
+checking if _XOPEN_SOURCE really is set... yes
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking whether exit is declared... yes
+checking if SIGWINCH is defined... yes
+checking for elf_begin in -lelf... yes
+checking if this is an SVR4 system... no
+checking if external sys_nerr is declared... no
+checking if external sys_nerr exists... no
+checking if external sys_errlist is declared... no
+checking if external sys_errlist exists... no
+checking for termios.h... yes
+checking for stdlib.h... (cached) yes
+checking for X11/Intrinsic.h... yes
+checking if we should define SYSV... no
+checking for uid_t in sys/types.h... yes
+checking if you want to see long compiling messages... yes
+checking for fgrep... grep -F
+checking if you want to use C11 _Noreturn feature... no
+checking if you want to turn on gcc warnings... no
+checking for poll.h... yes
+checking for pty.h... yes
+checking for stropts.h... no
+checking for sys/ioctl.h... yes
+checking for sys/param.h... yes
+checking for sys/poll.h... yes
+checking for sys/select.h... yes
+checking for sys/time.h... yes
+checking for termios.h... (cached) yes
+checking for poll... yes
+checking for putenv... yes
+checking for select... yes
+checking for strdup... yes
+checking for strcasecmp... yes
+checking for getgroups/setgroups... yes
+checking for nfds_t... yes
+checking if sys/time.h works with sys/select.h... yes
+checking for grantpt... yes
+checking for stropts.h... (cached) no
+checking for grantpt... (cached) yes
+checking for ptsname... yes
+checking for posix_openpt... yes
+checking if grantpt really works... yes
+checking for pty features...  pty_isatty pty_tcsetattr tty_tcsetattr
+checking for posix_openpt... (cached) yes
+checking if poll really works... yes
+checking if you want to use fontenc... maybe
+checking if you want to use iconv... maybe
+configure: using iconv
+checking for zError... yes
+checking for nl_langinfo and CODESET... yes
+checking for PATH separator... :
+checking for iconv... yes
+checking if the declaration of iconv() needs const.... no
+checking for location of encodings.dir file... /usr/share/fonts/X11/encodings/encodings.dir
+checking for location of locale alias file... /usr/share/X11/locale/locale.alias
+checking for groff... /usr/bin/groff
+checking for nroff... /usr/bin/nroff
+checking for tbl... /usr/bin/tbl
+checking for man2html... no
+checking for program to convert manpage to html... /usr/bin/groff
+checking if you want to use dmalloc for testing... no
+checking if you want to use dbmalloc for testing... no
+checking if you want to use valgrind for testing... no
+checking if you want to perform memory-leak testing... no
+checking if you want to enable debugging trace... no
+checking for an rpath option... -Wl,-rpath,
+checking if rpath-hack should be disabled... no
+checking for updated LDFLAGS... maybe
+checking for ldd... ldd
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./luit.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./iso2022.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./charset.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./parser.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./sys.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./other.c
+./parser.c: In function 'has_encoding':
+./parser.c:185:21: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  185 |         char *dot = strchr(locale, '.');
+      |                     ^~~~~~
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./fontenc.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./luitconv.c
+gcc -I. -I. -DHAVE_CONFIG_H -DLOCALE_ALIAS_FILE=\"/usr/share/X11/locale/locale.alias\" -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -g -O2  -c ./builtin.c
+/bin/sh ./plink.sh gcc -g -O2   -o luit luit.o iso2022.o charset.o parser.o sys.o other.o fontenc.o  luitconv.o builtin.o -lz
+/usr/bin/install -c luit /usr/bin/`echo luit|    sed 's,x,x,'`
+/bin/sh ./minstall.sh "/usr/bin/install -c -m 644" ./luit.man    /usr/share/man/man1/`echo luit|    sed 's,x,x,'`.1  /usr /usr/share/X11/locale/locale.alias
+/usr/bin/install -c -m 644 ./luit.man /usr/share/man/man1/luit.1
+Completed installation of executables and documentation.

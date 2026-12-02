@@ -1,0 +1,1235 @@
+######## xcb-util-image-0.4.1
+/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1 /sources/blfs/x/xcb-utils
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for XCB... yes
+checking whether libxcb was compiled against xcb-proto >= 1.6... checking for gawk... (cached) gawk
+yes
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wdeclaration-after-statement... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking whether make supports nested variables... (cached) yes
+checking whether to build developer documentation... yes
+checking for doxygen... no
+configure: WARNING: doxygen not found - documentation targets will be skipped
+checking for sys/shm.h... yes
+checking for XCB_SHM... yes
+checking for XPROTO... yes
+checking for XCB_UTIL... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating image/Makefile
+config.status: creating test/Makefile
+config.status: creating image/xcb-image.pc
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-recursive
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+Making all in image
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/image'
+  CC       xcb_image.lo
+  CCLD     libxcb-image.la
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/image'
+Making all in test
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/test'
+  CC       test_xcb_image-test_xcb_image.o
+  CC       test_formats-test_formats.o
+  CC       test_bitmap-test_bitmap.o
+  CC       test_xcb_image_shm-test_xcb_image_shm.o
+  CCLD     test_xcb_image_shm
+  CCLD     test_xcb_image
+  CCLD     test_bitmap
+  CCLD     test_formats
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/test'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+Making install in image
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/image'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/image'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libxcb-image.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb-image.pc '/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 xcb_image.h xcb_pixel.h xcb_bitops.h '/usr/include/xcb'
+libtool: install: /usr/bin/install -c .libs/libxcb-image.so.0.0.0 /usr/lib/libxcb-image.so.0.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-image.so.0.0.0 libxcb-image.so.0 || { rm -f libxcb-image.so.0 && ln -s libxcb-image.so.0.0.0 libxcb-image.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-image.so.0.0.0 libxcb-image.so || { rm -f libxcb-image.so && ln -s libxcb-image.so.0.0.0 libxcb-image.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-image.lai /usr/lib/libxcb-image.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/image'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/image'
+Making install in test
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/test'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/test'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1/test'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-image-0.4.1'
+/sources/blfs/x/xcb-utils
+######## xcb-util-keysyms-0.4.1
+/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1 /sources/blfs/x/xcb-utils
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for XCB... yes
+checking whether libxcb was compiled against xcb-proto >= 1.6... checking for gawk... (cached) gawk
+yes
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wdeclaration-after-statement... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking whether make supports nested variables... (cached) yes
+checking whether to build developer documentation... yes
+checking for doxygen... no
+configure: WARNING: doxygen not found - documentation targets will be skipped
+checking for XPROTO... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating keysyms/Makefile
+config.status: creating keysyms/xcb-keysyms.pc
+config.status: executing depfiles commands
+config.status: executing libtool commands
+Making all in keysyms
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1/keysyms'
+  CC       libxcb_keysyms_la-keysyms.lo
+  CCLD     libxcb-keysyms.la
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1/keysyms'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1'
+Making install in keysyms
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1/keysyms'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1/keysyms'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libxcb-keysyms.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb-keysyms.pc '/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 xcb_keysyms.h '/usr/include/xcb'
+libtool: install: /usr/bin/install -c .libs/libxcb-keysyms.so.1.0.0 /usr/lib/libxcb-keysyms.so.1.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-keysyms.so.1.0.0 libxcb-keysyms.so.1 || { rm -f libxcb-keysyms.so.1 && ln -s libxcb-keysyms.so.1.0.0 libxcb-keysyms.so.1; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-keysyms.so.1.0.0 libxcb-keysyms.so || { rm -f libxcb-keysyms.so && ln -s libxcb-keysyms.so.1.0.0 libxcb-keysyms.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-keysyms.lai /usr/lib/libxcb-keysyms.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1/keysyms'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1/keysyms'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-keysyms-0.4.1'
+/sources/blfs/x/xcb-utils
+######## xcb-util-renderutil-0.3.10
+/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10 /sources/blfs/x/xcb-utils
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for XCB... yes
+checking whether libxcb was compiled against xcb-proto >= 1.6... checking for gawk... (cached) gawk
+yes
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wdeclaration-after-statement... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking whether make supports nested variables... (cached) yes
+checking whether to build developer documentation... yes
+checking for doxygen... no
+configure: WARNING: doxygen not found - documentation targets will be skipped
+checking for XCB_RENDER... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating renderutil/Makefile
+config.status: creating renderutil/xcb-renderutil.pc
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-recursive
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+Making all in renderutil
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10/renderutil'
+  CC       cache.lo
+  CC       util.lo
+  CC       glyph.lo
+  CCLD     libxcb-render-util.la
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10/renderutil'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+Making install in renderutil
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10/renderutil'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10/renderutil'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libxcb-render-util.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb_renderutil.h '/usr/include/xcb'
+ /usr/bin/install -c -m 644 xcb-renderutil.pc '/usr/lib/pkgconfig'
+libtool: install: /usr/bin/install -c .libs/libxcb-render-util.so.0.0.0 /usr/lib/libxcb-render-util.so.0.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-render-util.so.0.0.0 libxcb-render-util.so.0 || { rm -f libxcb-render-util.so.0 && ln -s libxcb-render-util.so.0.0.0 libxcb-render-util.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-render-util.so.0.0.0 libxcb-render-util.so || { rm -f libxcb-render-util.so && ln -s libxcb-render-util.so.0.0.0 libxcb-render-util.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-render-util.lai /usr/lib/libxcb-render-util.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10/renderutil'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10/renderutil'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-renderutil-0.3.10'
+/sources/blfs/x/xcb-utils
+######## xcb-util-wm-0.4.2
+/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2 /sources/blfs/x/xcb-utils
+configure: loading site script /usr/share/config.site
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for m4 that supports -I option... /usr/bin/m4
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for XCB... yes
+checking whether libxcb was compiled against xcb-proto >= 1.6... checking for gawk... (cached) gawk
+yes
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wdeclaration-after-statement... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking whether make supports nested variables... (cached) yes
+checking whether to build developer documentation... yes
+checking for doxygen... no
+configure: WARNING: doxygen not found - documentation targets will be skipped
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating icccm/Makefile
+config.status: creating icccm/xcb-icccm.pc
+config.status: creating ewmh/Makefile
+config.status: creating ewmh/xcb-ewmh.pc
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-recursive
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+Making all in icccm
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/icccm'
+  CC       icccm.lo
+icccm.c: In function 'xcb_icccm_get_wm_class_from_reply':
+icccm.c:344:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  344 |   int len = xcb_get_property_value_length(prop->_reply);
+      |   ^~~
+icccm.c:353:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  353 |   int name_len = strlen(prop->instance_name);
+      |   ^~~
+icccm.c: In function 'xcb_icccm_get_wm_hints_from_reply':
+icccm.c:755:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  755 |   int length = xcb_get_property_value_length(reply);
+      |   ^~~
+  CCLD     libxcb-icccm.la
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/icccm'
+Making all in ewmh
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+  GEN      ewmh.c
+  GEN      xcb_ewmh.h
+make  all-am
+make[3]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+  CC       ewmh.lo
+ewmh.c: In function 'xcb_ewmh_init_atoms':
+ewmh.c:605:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  605 |   const xcb_setup_t *setup = xcb_get_setup(c);
+      |   ^~~~~
+ewmh.c:615:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  615 |   xcb_screen_iterator_t screen_iter = xcb_setup_roots_iterator(setup);
+      |   ^~~~~~~~~~~~~~~~~~~~~
+ewmh.c:623:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  623 |   xcb_intern_atom_cookie_t *ewmh_cookies = malloc(sizeof(xcb_intern_atom_cookie_t) *
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+ewmh.c: In function 'xcb_ewmh_get_desktop_geometry_from_reply':
+ewmh.c:761:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  761 |   uint32_t *value = (uint32_t *) xcb_get_property_value(r);
+      |   ^~~~~~~~
+ewmh.c: In function 'xcb_ewmh_get_wm_icon_from_reply':
+ewmh.c:1232:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+ 1232 |   uint32_t r_value_len = xcb_get_property_value_length(r);
+      |   ^~~~~~~~
+ewmh.c: In function 'xcb_ewmh_get_wm_icon_next':
+ewmh.c:1320:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+ 1320 |   uint64_t icon_len = iterator->width * (uint64_t) iterator->height;
+      |   ^~~~~~~~
+ewmh.c: In function 'xcb_ewmh_get_wm_sync_request_counter_from_reply':
+ewmh.c:1452:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+ 1452 |   uint32_t *r_value = (uint32_t *) xcb_get_property_value(r);
+      |   ^~~~~~~~
+  CCLD     libxcb-ewmh.la
+make[3]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+Making install in icccm
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/icccm'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/icccm'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libxcb-icccm.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb_icccm.h '/usr/include/xcb'
+ /usr/bin/install -c -m 644 xcb-icccm.pc '/usr/lib/pkgconfig'
+libtool: install: /usr/bin/install -c .libs/libxcb-icccm.so.4.0.0 /usr/lib/libxcb-icccm.so.4.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-icccm.so.4.0.0 libxcb-icccm.so.4 || { rm -f libxcb-icccm.so.4 && ln -s libxcb-icccm.so.4.0.0 libxcb-icccm.so.4; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-icccm.so.4.0.0 libxcb-icccm.so || { rm -f libxcb-icccm.so && ln -s libxcb-icccm.so.4.0.0 libxcb-icccm.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-icccm.lai /usr/lib/libxcb-icccm.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/icccm'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/icccm'
+Making install in ewmh
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make  install-am
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make[3]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libxcb-ewmh.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb-ewmh.pc '/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 xcb_ewmh.h '/usr/include/xcb'
+libtool: install: /usr/bin/install -c .libs/libxcb-ewmh.so.2.0.0 /usr/lib/libxcb-ewmh.so.2.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-ewmh.so.2.0.0 libxcb-ewmh.so.2 || { rm -f libxcb-ewmh.so.2 && ln -s libxcb-ewmh.so.2.0.0 libxcb-ewmh.so.2; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-ewmh.so.2.0.0 libxcb-ewmh.so || { rm -f libxcb-ewmh.so && ln -s libxcb-ewmh.so.2.0.0 libxcb-ewmh.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-ewmh.lai /usr/lib/libxcb-ewmh.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[3]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2/ewmh'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-wm-0.4.2'
+/sources/blfs/x/xcb-utils
+######## xcb-util-cursor-0.1.6
+/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6 /sources/blfs/x/xcb-utils
+configure: loading site script /usr/share/config.site
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports the include directive... yes (GNU style)
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking dependency style of gcc... gcc3
+checking for ssize_t... yes
+checking for m4 that supports -I option... /usr/bin/m4
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for XCB... yes
+checking whether libxcb was compiled against xcb-proto >= 1.6... checking for gawk... (cached) gawk
+yes
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking whether to build developer documentation... yes
+checking for doxygen... no
+configure: WARNING: doxygen not found - documentation targets will be skipped
+checking for endian.h... yes
+checking for le32toh... no
+checking for XCB_RENDER... yes
+checking for XCB_RENDERUTIL... yes
+checking for XCB_IMAGE... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating cursor/Makefile
+config.status: creating cursor/xcb-cursor.pc
+config.status: creating xcb_util_intro
+config.status: executing depfiles commands
+config.status: executing libtool commands
+Making all in cursor
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6/cursor'
+  CC       libxcb_cursor_la-cursor.lo
+  CC       libxcb_cursor_la-shape_to_id.lo
+  CC       libxcb_cursor_la-load_cursor.lo
+  CC       libxcb_cursor_la-parse_cursor_file.lo
+shape_to_id.gperf:80:1: warning: no previous prototype for 'in_word_set' [-Wmissing-prototypes]
+   80 | xterm,76
+      | ^~~~~~~~   
+  CCLD     libxcb-cursor.la
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6/cursor'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6'
+Making install in cursor
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6/cursor'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6/cursor'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libxcb-cursor.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb_cursor.h '/usr/include/xcb'
+ /usr/bin/install -c -m 644 xcb-cursor.pc '/usr/lib/pkgconfig'
+libtool: install: /usr/bin/install -c .libs/libxcb-cursor.so.0.0.0 /usr/lib/libxcb-cursor.so.0.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-cursor.so.0.0.0 libxcb-cursor.so.0 || { rm -f libxcb-cursor.so.0 && ln -s libxcb-cursor.so.0.0.0 libxcb-cursor.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-cursor.so.0.0.0 libxcb-cursor.so || { rm -f libxcb-cursor.so && ln -s libxcb-cursor.so.0.0.0 libxcb-cursor.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-cursor.lai /usr/lib/libxcb-cursor.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6/cursor'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6/cursor'
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6'
+make[2]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6'
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-cursor-0.1.6'
+/sources/blfs/x/xcb-utils
+######## xcb-util-errors-1.0.1
+/sources/blfs/x/xcb-utils/xcb-util-errors-1.0.1 /sources/blfs/x/xcb-utils
+configure: loading site script /usr/share/config.site
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports the include directive... yes (GNU style)
+checking whether make supports nested variables... yes
+checking dependency style of gcc... gcc3
+checking for ssize_t... yes
+checking for m4 that supports -I option... /usr/bin/m4
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether __clang__ is declared... no
+checking whether __INTEL_COMPILER is declared... no
+checking whether __SUNPRO_C is declared... no
+checking for XCB... yes
+checking whether libxcb was compiled against xcb-proto >= 1.6... checking for gawk... (cached) gawk
+yes
+checking if gcc supports -Werror=unknown-warning-option... no
+checking if gcc supports -Werror=unused-command-line-argument... no
+checking if gcc supports -Wall... yes
+checking if gcc supports -Wpointer-arith... yes
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wdeclaration-after-statement... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+checking whether make supports nested variables... (cached) yes
+checking whether to build developer documentation... yes
+checking for doxygen... no
+configure: WARNING: doxygen not found - documentation targets will be skipped
+checking for python... no
+checking for python2... no
+checking for python3... /usr/bin/python3
+checking for python version... 3.14
+checking for python platform... linux
+checking for GNU default python prefix... ${prefix}
+checking for GNU default python exec_prefix... ${exec_prefix}
+checking for python script directory (pythondir)... ${PYTHON_PREFIX}/lib/python3.14/site-packages
+checking for python extension module directory (pyexecdir)... ${PYTHON_EXEC_PREFIX}/lib/python3.14/site-packages
+checking for XCBPROTO... yes
+checking XCBPROTO_XCBINCLUDEDIR... /usr/share/xcb
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating xcb-errors.pc
+config.status: executing depfiles commands
+config.status: executing libtool commands
+  GEN      src/extensions.c
+  CC       src/libxcb_errors_la-xcb_errors.lo
+Glx: Ignoring invalid error Generic (-1)
+  CC       src/libxcb_errors_la-extensions.lo
+  CCLD     libxcb-errors.la
+make[1]: Entering directory '/sources/blfs/x/xcb-utils/xcb-util-errors-1.0.1'
+ /usr/bin/mkdir -p '/usr/lib'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/usr/include/xcb'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libxcb-errors.la '/usr/lib'
+ /usr/bin/install -c -m 644 xcb-errors.pc '/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 src/xcb_errors.h '/usr/include/xcb'
+libtool: install: /usr/bin/install -c .libs/libxcb-errors.so.0.0.0 /usr/lib/libxcb-errors.so.0.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-errors.so.0.0.0 libxcb-errors.so.0 || { rm -f libxcb-errors.so.0 && ln -s libxcb-errors.so.0.0.0 libxcb-errors.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libxcb-errors.so.0.0.0 libxcb-errors.so || { rm -f libxcb-errors.so && ln -s libxcb-errors.so.0.0.0 libxcb-errors.so; }; })
+libtool: install: /usr/bin/install -c .libs/libxcb-errors.lai /usr/lib/libxcb-errors.la
+libtool: finish: PATH="/usr/bin:/usr/sbin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[1]: Leaving directory '/sources/blfs/x/xcb-utils/xcb-util-errors-1.0.1'
+/sources/blfs/x/xcb-utils

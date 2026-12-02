@@ -1,0 +1,27 @@
+SCRIPTS PARA X WINDOW + FLUXBOX EN LFS (BLFS 13.1-systemd)
+==========================================================
+
+Los comandos de cada paquete salen del libro BLFS 13.1 (rama r13.1 del
+repositorio oficial lfs-book/blfs). Cada script agrupa una etapa, guarda un log
+por paquete en /sources/blfs/x/logs y marca lo terminado en /sources/blfs/x/hechos,
+asi que si una etapa falla, se corrige y se vuelve a correr: salta lo ya hecho.
+
+Unico cambio respecto del libro: Mesa se configura solo para X11, sin LLVM ni
+Vulkan, con los drivers svga (GPU VMSVGA de VirtualBox) y softpipe. Asi se evita
+compilar LLVM, que tardaria varias horas y no aporta para el TP.
+
+ORDEN
+  En Rocky (host, root):   descargar.sh
+  En el chroot (root):     etapa0 ... etapa7, de a una
+
+  etapa0-entorno.sh         /etc/profile.d/xorg.sh
+  etapa1-base.sh            util-macros, xorgproto, libXau, libXdmcp, xcb-proto, libxcb, libpng, FreeType, Fontconfig
+  etapa2-librerias.sh       32 Xorg Libraries, libxcvt, xcb-util, XCB Utilities
+  etapa3-mesa.sh            libdrm, Mako, PyYAML, Mesa
+  etapa4-apps-fuentes.sh    xbitmaps, 33 Xorg Apps, xcursor-themes, Xorg Fonts, XKeyboardConfig, luit, DejaVu
+  etapa5-servidor.sh        Pixman, libepoxy, Xorg-Server, mtdev, libevdev, libinput, xf86-input-libinput, xinit
+  etapa6-fluxbox.sh         xterm, Fluxbox y su configuracion para el usuario joaquin
+  etapa7-kernel.sh          recompila el kernel con DRM (vmwgfx, vboxvideo, simpledrm) y evdev
+
+Nota de seguridad para la Parte 2: xinit deja /usr/bin/Xorg con SUID root (el libro
+lo indica cuando no hay systemd-logind con PAM). Es un hallazgo para la postura inicial.

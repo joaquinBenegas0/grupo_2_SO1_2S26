@@ -1,0 +1,13 @@
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: PyYAML
+  Building wheel for PyYAML (pyproject.toml): started
+  Building wheel for PyYAML (pyproject.toml): finished with status 'done'
+  Created wheel for PyYAML: filename=pyyaml-6.0.3-cp314-cp314-linux_x86_64.whl size=45464 sha256=ce0826c5e6c436e16894bc7d26c1b079c0fe129ab8d74a83c73d58a8f3721272
+  Stored in directory: /tmp/pip-ephem-wheel-cache-gjquf2lf/wheels/f1/22/2c/749975d1dbf83c7127c91a3186d3d530b3fe01f5e9fc7b3946
+Successfully built PyYAML
+Looking in links: dist
+Processing ./dist/pyyaml-6.0.3-cp314-cp314-linux_x86_64.whl
+Installing collected packages: PyYAML
+Successfully installed PyYAML-6.0.3
